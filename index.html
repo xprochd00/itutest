@@ -335,6 +335,22 @@ function viewExamStart() {
   app.querySelectorAll('[data-m]').forEach(b => b.onclick = () => newExam(b.dataset.m, b.dataset.n === 'all' ? 0 : 20));
 }
 
+// Lišta nad testom: čo práve beží + návrat na výber testu (20 / všetky, režim)
+function examBar() {
+  const mode = exam.mode === 'sheet' ? 'všetko na jednej stránke' : 'po jednej otázke';
+  return `<div class="card" style="padding:10px 14px"><div class="actions" style="margin:0">
+    <span class="muted" style="font-size:14px">Test: ${exam.list.length} otázok · ${mode}</span><span style="flex:1"></span>
+    <button id="choose">Vybrať iný test</button></div></div>`;
+}
+function bindChoose() {
+  const b = app.querySelector('#choose');
+  if (b) b.onclick = () => {
+    const busy = !exam.done && (exam.mode === 'sheet' ? Object.values(exam.sel).some(v => v.length) : exam.i > 0 && exam.i < exam.list.length);
+    if (busy && !confirm('Rozpracovaný test sa zahodí. Pokračovať?')) return;
+    exam = null; saveExam(); viewExamStart();
+  };
+}
+const againLabel = () => exam.size > 0 ? `Nový test (${exam.size} otázok)` : exam.size === 0 ? 'Nový test (všetky otázky)' : 'Nový test';
 function viewExam() {
   if (!exam) exam = loadExam();
   if (!exam) return viewExamStart();
@@ -343,7 +359,7 @@ function viewExam() {
   const q = exam.list[exam.i];
   const ok = exam.results.filter(Boolean).length;
   const box = document.createElement('div');
-  app.innerHTML = `<div class="meta"><span>Otázka ${exam.i + 1} / ${exam.list.length}</span><span>Zatiaľ správne ${ok} / ${exam.i}</span></div>
+  app.innerHTML = examBar() + `<div class="meta"><span>Otázka ${exam.i + 1} / ${exam.list.length}</span><span>Zatiaľ správne ${ok} / ${exam.i}</span></div>
     <div class="progress"><div style="width:${100 * exam.i / exam.list.length}%"></div></div>`;
   app.appendChild(box);
   renderQuestion(box, q, {
@@ -353,6 +369,7 @@ function viewExam() {
     onDone: correct => { exam.results.push(correct); exam.i++; saveExam(); viewExam(); }
   });
   app.insertAdjacentHTML('beforeend', `<div class="actions"><button id="stop">Ukončiť a vyhodnotiť</button></div>`);
+  bindChoose();
   app.querySelector('#stop').onclick = () => {
     if (!confirm('Ukončiť test a vyhodnotiť zodpovedané otázky?')) return;
     exam.list = exam.list.slice(0, exam.results.length); exam.i = exam.list.length; saveExam(); viewExam();
@@ -364,11 +381,12 @@ function examResult() {
   const ok = exam.results.filter(Boolean).length, n = exam.list.length;
   const wrong = exam.list.filter((q, i) => !exam.results[i]);
   app.innerHTML = `<div class="card"><h2 style="margin-top:0">Výsledok testu: ${ok} / ${n} (${n ? Math.round(100 * ok / n) : 0} %)</h2>
-    <div class="actions"><button class="primary" id="again">Nový test</button>
+    <div class="actions"><button class="primary" id="again">${againLabel()}</button><button id="choose">Vybrať iný test</button>
     ${wrong.length ? `<button id="retry">Zopakovať chybné (${wrong.length})</button>` : ''}</div></div>
     <div class="card">${exam.list.map((q, i) => ({ q, r: exam.results[i] })).sort((a, b) => a.r - b.r).map(x => listItem(x.q, x.r)).join('') || '<p class="muted">Žiadne zodpovedané otázky.</p>'}</div>`;
   app.querySelector('#again').onclick = () => exam.size >= 0 ? newExam(exam.mode, exam.size) : (exam = null, saveExam(), viewExamStart());
   if (wrong.length) app.querySelector('#retry').onclick = () => startExam(wrong, 'one');
+  bindChoose();
 }
 
 // ---------- test na jednej stránke ----------
@@ -386,10 +404,10 @@ function viewSheet() {
     const wrong = exam.list.filter(q => !sheetCorrect(q));
     head = `<div class="card"><h2 style="margin-top:0">Výsledok testu: ${ok} / ${n} (${Math.round(100 * ok / n)} %)</h2>
       <label class="chk"><input type="checkbox" id="onlyWrong"> Zobraziť len chybné</label>
-      <div class="actions"><button class="primary" id="again">Nový test</button>
+      <div class="actions"><button class="primary" id="again">${againLabel()}</button><button id="choose">Vybrať iný test</button>
       ${wrong.length ? `<button id="retry">Zopakovať chybné (${wrong.length})</button>` : ''}</div></div>`;
   } else {
-    head = `<div class="meta" style="position:sticky;top:var(--hdr,56px);background:var(--bg);padding:8px 0;z-index:2">
+    head = examBar() + `<div class="meta" style="position:sticky;top:var(--hdr,56px);background:var(--bg);padding:8px 0;z-index:2">
       <span id="cnt"></span><span>vyhodnotí sa na konci</span></div>`;
   }
   const cards = exam.list.map((q, k) => {
@@ -408,6 +426,7 @@ function viewSheet() {
   }).join('');
   const foot = exam.done ? '' : `<div class="actions"><button class="primary" id="eval">Vyhodnotiť test</button><button id="cancel">Zrušiť test</button></div>`;
   app.innerHTML = head + cards + foot;
+  bindChoose();
   document.documentElement.style.setProperty('--hdr', document.querySelector('header').offsetHeight + 'px');
 
   if (exam.done) {
