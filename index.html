@@ -248,7 +248,7 @@ function viewHome() {
       </div>
       <div class="actions">
         <button class="primary" data-go="learn">Začať učenie</button>
-        <button data-go="exam">Test (20 otázok alebo všetky)</button>
+        <button data-go="exam">Test (20 otázok)</button>
       </div>
     </div>
     <div class="card">
@@ -303,6 +303,9 @@ function loadExam() {
   if (list.length !== e.ids.length) return null;
   return Object.assign(e, { list });
 }
+// Nový test: vždy 20 náhodne vybraných a zamiešaných otázok (aj poradie možností sa zamieša)
+const EXAM_SIZE = 20;
+function newExam(mode) { startExam(shuffle(pool()).slice(0, EXAM_SIZE), mode); window.scrollTo(0, 0); }
 function startExam(list, mode) {
   list = shuffle(list);
   exam = { mode, list, i: 0, results: [], sel: {}, done: false, order: {} };
@@ -317,17 +320,14 @@ function viewExamStart() {
     <h3>Všetko na jednej stránke</h3>
     <p class="muted" style="font-size:14px">Odpovedáš bez kontroly, vyhodnotí sa až na konci.</p>
     <div class="actions">
-      <button class="primary" data-n="20" data-m="sheet">20 náhodných otázok</button>
-      <button data-n="all" data-m="sheet">Všetky otázky (${all.length})</button>
+      <button class="primary" data-m="sheet">Začať test (20 otázok)</button>
     </div>
     <h3>Po jednej otázke</h3>
     <p class="muted" style="font-size:14px">Po každej otázke hneď vidíš, či si odpovedal správne.</p>
     <div class="actions">
-      <button data-n="20" data-m="one">20 náhodných otázok</button>
-      <button data-n="all" data-m="one">Všetky otázky (${all.length})</button>
+      <button data-m="one">Začať test (20 otázok)</button>
     </div></div>`;
-  app.querySelectorAll('[data-m]').forEach(b => b.onclick = () =>
-    startExam(b.dataset.n === 'all' ? all : shuffle(all).slice(0, 20), b.dataset.m));
+  app.querySelectorAll('[data-m]').forEach(b => b.onclick = () => newExam(b.dataset.m));
 }
 
 function viewExam() {
@@ -362,7 +362,7 @@ function examResult() {
     <div class="actions"><button class="primary" id="again">Nový test</button>
     ${wrong.length ? `<button id="retry">Zopakovať chybné (${wrong.length})</button>` : ''}</div></div>
     <div class="card">${exam.list.map((q, i) => ({ q, r: exam.results[i] })).sort((a, b) => a.r - b.r).map(x => listItem(x.q, x.r)).join('') || '<p class="muted">Žiadne zodpovedané otázky.</p>'}</div>`;
-  app.querySelector('#again').onclick = () => { exam = null; saveExam(); viewExamStart(); };
+  app.querySelector('#again').onclick = () => newExam(exam.mode);
   if (wrong.length) app.querySelector('#retry').onclick = () => startExam(wrong, 'one');
 }
 
@@ -406,7 +406,7 @@ function viewSheet() {
   document.documentElement.style.setProperty('--hdr', document.querySelector('header').offsetHeight + 'px');
 
   if (exam.done) {
-    app.querySelector('#again').onclick = () => { exam = null; saveExam(); viewExamStart(); };
+    app.querySelector('#again').onclick = () => newExam(exam.mode);
     const r = app.querySelector('#retry');
     if (r) r.onclick = () => startExam(exam.list.filter(q => !sheetCorrect(q)), 'sheet');
     app.querySelector('#onlyWrong').onchange = e =>
