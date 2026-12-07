@@ -77,12 +77,12 @@
 <main id="app"><p class="muted">Načítavam otázky…</p></main>
 
 <script>
-const STORE = 'itu-progress-v2';
+const STORE = 'itu-progress-v3';
 const SETTINGS = 'itu-settings-v2';
 let Q = [];
 // progress: { n: počet zodpovedaných otázok pri učení, q: { id -> {ok, bad, streak, state, due} } }
 let progress = JSON.parse(localStorage.getItem(STORE) || '{"n":0,"q":{}}');
-let settings = Object.assign({ includeCards: true, shuffleOpts: true }, JSON.parse(localStorage.getItem(SETTINGS) || '{}'));
+let settings = Object.assign({ shuffleOpts: true }, JSON.parse(localStorage.getItem(SETTINGS) || '{}'));
 const app = document.getElementById('app');
 const GAP = 5;          // po chybe sa otázka vráti po 5 iných otázkach
 const MASTER = 2;       // pomýlenú otázku treba 2× po sebe správne
@@ -114,7 +114,7 @@ function record(q, correct) {
   progress.q[q.id] = s; progress.n = n + 1; save();
 }
 
-function pool() { return Q.filter(q => settings.includeCards || !isCard(q)); }
+function pool() { return Q.filter(q => !isCard(q)); }
 
 // Vráti {q, why}
 function pickNext(prevId) {
@@ -237,7 +237,6 @@ function viewHome() {
     </div>
     <div class="card">
       <h3 style="margin-top:0">Nastavenia</h3>
-      <label class="chk"><input type="checkbox" id="sCards" ${settings.includeCards ? 'checked' : ''}> Zahrnúť otázky bez možností (len odpoveď, „kartičky“)</label>
       <label class="chk"><input type="checkbox" id="sShuf" ${settings.shuffleOpts ? 'checked' : ''}> Zamiešať poradie možností</label>
       <div class="actions"><button id="reset">Vymazať môj postup</button></div>
       <p class="muted" style="font-size:14px"><b>Ako funguje učenie:</b> nové otázky idú v náhodnom poradí. Keď sa pomýliš,
@@ -249,7 +248,6 @@ function viewHome() {
       študentských vypracovaní, takže sa môže vyskytnúť chyba.</p>
     </div>`;
   app.querySelectorAll('[data-go]').forEach(b => b.onclick = () => go(b.dataset.go));
-  app.querySelector('#sCards').onchange = e => { settings.includeCards = e.target.checked; saveSettings(); };
   app.querySelector('#sShuf').onchange = e => { settings.shuffleOpts = e.target.checked; saveSettings(); };
   app.querySelector('#reset').onclick = () => {
     if (confirm('Naozaj vymazať celý postup?')) { progress = { n: 0, q: {} }; save(); viewHome(); }
