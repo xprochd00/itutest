@@ -69,7 +69,7 @@
     <nav>
       <button data-view="home">Prehľad</button>
       <button data-view="learn">Učenie</button>
-      <button data-view="exam">Test (20)</button>
+      <button data-view="exam">Test</button>
       <button data-view="browse">Všetky otázky</button>
     </nav>
   </div>
@@ -232,7 +232,7 @@ function viewHome() {
       </div>
       <div class="actions">
         <button class="primary" data-go="learn">Začať učenie</button>
-        <button data-go="exam">Skúšobný test (20 otázok)</button>
+        <button data-go="exam">Test (20 otázok alebo všetky)</button>
       </div>
     </div>
     <div class="card">
@@ -270,32 +270,65 @@ function viewLearn(prevId) {
   window.scrollTo(0, 0);
 }
 
+// Rozpracovaný test sa ukladá, aby sa nestratil pri obnovení stránky.
+const EXAM = 'itu-exam-v1';
 let exam = null;
-function viewExam(restart) {
-  if (!exam || restart) {
-    const p = Q.filter(q => !isCard(q));
-    exam = { list: shuffle(p).slice(0, 20), i: 0, results: [] };
-  }
+function saveExam() { localStorage.setItem(EXAM, JSON.stringify(exam && { ids: exam.list.map(q => q.id), i: exam.i, results: exam.results })); }
+function loadExam() {
+  const e = JSON.parse(localStorage.getItem(EXAM) || 'null');
+  if (!e) return null;
+  const list = e.ids.map(id => Q.find(q => q.id === id)).filter(Boolean);
+  return list.length === e.ids.length ? { list, i: e.i, results: e.results } : null;
+}
+function startExam(list) {
+  exam = { list: shuffle(list), i: 0, results: [] };
+  saveExam(); viewExam();
+}
+function viewExamStart() {
+  keyHandler = null;
+  const all = pool();
+  app.innerHTML = `<div class="card"><h2 style="margin-top:0">Test</h2>
+    <p class="muted">Test neovplyvňuje postup v učení. Rozpracovaný test sa uloží, môžeš sa k nemu vrátiť.</p>
+    <div class="actions">
+      <button class="primary" id="t20">20 náhodných otázok</button>
+      <button id="tall">Všetky otázky (${all.length})</button>
+    </div></div>`;
+  app.querySelector('#t20').onclick = () => startExam(shuffle(all).slice(0, 20));
+  app.querySelector('#tall').onclick = () => startExam(all);
+}
+function viewExam() {
+  if (!exam) exam = loadExam();
+  if (!exam) return viewExamStart();
   if (exam.i >= exam.list.length) return examResult();
   const q = exam.list[exam.i];
+  const ok = exam.results.filter(Boolean).length;
   const box = document.createElement('div');
-  app.innerHTML = `<div class="progress"><div style="width:${100 * exam.i / exam.list.length}%"></div></div>`;
+  app.innerHTML = `<div class="meta"><span>Otázka ${exam.i + 1} / ${exam.list.length}</span><span>Zatiaľ správne ${ok} / ${exam.i}</span></div>
+    <div class="progress"><div style="width:${100 * exam.i / exam.list.length}%"></div></div>`;
   app.appendChild(box);
   renderQuestion(box, q, {
-    header: `Test – otázka ${exam.i + 1} / ${exam.list.length}`,
+    header: 'Test',
     nextLabel: exam.i + 1 === exam.list.length ? 'Výsledok' : 'Ďalšia',
     recordProgress: false,
-    onDone: correct => { exam.results.push(correct); exam.i++; viewExam(); }
+    onDone: correct => { exam.results.push(correct); exam.i++; saveExam(); viewExam(); }
   });
+  app.insertAdjacentHTML('beforeend', `<div class="actions"><button id="stop">Ukončiť a vyhodnotiť</button></div>`);
+  app.querySelector('#stop').onclick = () => {
+    if (!confirm('Ukončiť test a vyhodnotiť zodpovedané otázky?')) return;
+    exam.list = exam.list.slice(0, exam.results.length); exam.i = exam.list.length; saveExam(); viewExam();
+  };
   window.scrollTo(0, 0);
 }
 function examResult() {
   keyHandler = null;
   const ok = exam.results.filter(Boolean).length, n = exam.list.length;
-  app.innerHTML = `<div class="card"><h2 style="margin-top:0">Výsledok testu: ${ok} / ${n} (${Math.round(100 * ok / n)} %)</h2>
-    <div class="actions"><button class="primary" id="again">Nový test</button></div></div>
-    <div class="card">${exam.list.map((q, i) => listItem(q, exam.results[i])).join('')}</div>`;
-  app.querySelector('#again').onclick = () => viewExam(true);
+  const wrong = exam.list.filter((q, i) => !exam.results[i]);
+  app.innerHTML = `<div class="card"><h2 style="margin-top:0">Výsledok testu: ${ok} / ${n} (${n ? Math.round(100 * ok / n) : 0} %)</h2>
+    <div class="actions"><button class="primary" id="again">Nový test</button>
+    ${wrong.length ? `<button id="retry">Zopakovať chybné (${wrong.length})</button>` : ''}</div></div>
+    <div class="card">${exam.list.map((q, i) => ({ q, r: exam.results[i] })).sort((a, b) => a.r - b.r).map(x => listItem(x.q, x.r)).join('') || '<p class="muted">Žiadne zodpovedané otázky.</p>'}</div>`;
+  app.querySelector('#again').onclick = () => { exam = null; saveExam(); viewExamStart(); };
+  if (wrong.length) app.querySelector('#retry').onclick = () => startExam(wrong);
 }
 
 function listItem(q, result) {
@@ -332,7 +365,7 @@ function viewBrowse() {
 function go(view) {
   document.querySelectorAll('nav button').forEach(b => b.classList.toggle('active', b.dataset.view === view));
   location.hash = view;
-  ({ home: viewHome, learn: () => viewLearn(), exam: () => viewExam(false), browse: viewBrowse }[view] || viewHome)();
+  ({ home: viewHome, learn: () => viewLearn(), exam: () => viewExam(), browse: viewBrowse }[view] || viewHome)();
 }
 document.querySelectorAll('nav button').forEach(b => b.onclick = () => go(b.dataset.view));
 
