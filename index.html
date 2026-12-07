@@ -77,48 +77,58 @@
 <main id="app"><p class="muted">Načítavam otázky…</p></main>
 
 <script>
-const STORE = 'itu-progress-v1';
-const SETTINGS = 'itu-settings-v1';
+const STORE = 'itu-progress-v2';
+const SETTINGS = 'itu-settings-v2';
 let Q = [];
-let progress = JSON.parse(localStorage.getItem(STORE) || '{}');   // id -> {ok, bad, streak, last}
-let settings = Object.assign({ onlyWeak: false, includeCards: true, shuffleOpts: true }, JSON.parse(localStorage.getItem(SETTINGS) || '{}'));
+// progress: { n: počet zodpovedaných otázok pri učení, q: { id -> {ok, bad, streak, state, due} } }
+let progress = JSON.parse(localStorage.getItem(STORE) || '{"n":0,"q":{}}');
+let settings = Object.assign({ includeCards: true, shuffleOpts: true }, JSON.parse(localStorage.getItem(SETTINGS) || '{}'));
 const app = document.getElementById('app');
-const MASTER = 2; // koľkokrát po sebe správne = naučené
+const GAP = 5;          // po chybe sa otázka vráti po 5 iných otázkach
+const MASTER = 2;       // pomýlenú otázku treba 2× po sebe správne
+const REVIEW_P = 0.1;   // pravdepodobnosť náhodného opakovania naučenej otázky
 
 const save = () => localStorage.setItem(STORE, JSON.stringify(progress));
 const saveSettings = () => localStorage.setItem(SETTINGS, JSON.stringify(settings));
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const shuffle = a => { a = a.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+const rand = a => a[Math.floor(Math.random() * a.length)];
 const isCard = q => !q.opts;
-const st = q => progress[q.id] || { ok: 0, bad: 0, streak: 0, last: 0 };
-const mastered = q => st(q).streak >= MASTER;
+const st = q => progress.q[q.id] || { ok: 0, bad: 0, streak: 0, state: 'new', due: 0 };
+const mastered = q => st(q).state === 'mastered';
+const learning = q => st(q).state === 'learning';
+const isNew = q => st(q).state === 'new';
 
 function record(q, correct) {
-  const s = st(q);
-  if (correct) { s.ok++; s.streak++; } else { s.bad++; s.streak = 0; }
-  s.last = Date.now();
-  progress[q.id] = s; save();
+  const s = st(q), n = progress.n;
+  if (correct) {
+    s.ok++; s.streak++;
+    if (s.state === 'new') s.state = 'mastered';                 // hneď napoprvé správne
+    else if (s.state === 'learning') {
+      if (s.streak >= MASTER) s.state = 'mastered';
+      else s.due = n + GAP + 1;                                  // ešte raz o 5 otázok
+    }
+  } else {
+    s.bad++; s.streak = 0; s.state = 'learning';
+    s.due = n + GAP + 1;                                         // vráti sa po 5 iných otázkach
+  }
+  progress.q[q.id] = s; progress.n = n + 1; save();
 }
 
-function pool() {
-  let p = Q.filter(q => settings.includeCards || !isCard(q));
-  if (settings.onlyWeak) p = p.filter(q => !mastered(q));
-  return p;
-}
+function pool() { return Q.filter(q => settings.includeCards || !isCard(q)); }
 
-// Vážený výber: nevidené a chybné otázky majú prednosť, naučené zriedka.
-function pickNext(exclude) {
-  const p = pool().filter(q => q.id !== exclude);
+// Vráti {q, why}
+function pickNext(prevId) {
+  const p = pool().filter(q => q.id !== prevId);
   if (!p.length) return null;
-  const w = p.map(q => {
-    const s = st(q);
-    if (!s.ok && !s.bad) return 4;
-    if (s.streak >= MASTER) return 0.3;
-    return 3 + Math.min(s.bad, 5) - s.streak;
-  });
-  let r = Math.random() * w.reduce((a, b) => a + b, 0);
-  for (let i = 0; i < p.length; i++) { r -= w[i]; if (r <= 0) return p[i]; }
-  return p[p.length - 1];
+  const byDue = (a, b) => st(a).due - st(b).due;
+  const due = p.filter(q => learning(q) && st(q).due <= progress.n).sort(byDue);
+  if (due.length) return { q: due[0], why: 'Opakovanie chyby' };
+  const done = p.filter(mastered), fresh = p.filter(isNew), waiting = p.filter(learning).sort(byDue);
+  if (done.length && Math.random() < REVIEW_P) return { q: rand(done), why: 'Náhodné opakovanie naučenej' };
+  if (fresh.length) return { q: rand(fresh), why: 'Nová otázka' };
+  if (waiting.length) return done.length ? { q: rand(done), why: 'Náhodné opakovanie naučenej' } : { q: waiting[0], why: 'Opakovanie chyby' };
+  return { q: rand(done), why: 'Všetko naučené – náhodné opakovanie' };
 }
 
 // ---------- rendering of one question ----------
@@ -128,9 +138,9 @@ function renderQuestion(container, q, opts) {
   const selected = new Set();
   let checked = false;
   const s = st(q);
-  const badge = (!s.ok && !s.bad) ? '<span class="badge">nová</span>'
+  const badge = isNew(q) ? '<span class="badge">nová</span>'
     : mastered(q) ? '<span class="badge ok">naučená</span>'
-    : `<span class="badge bad">✓ ${s.ok} / ✗ ${s.bad}</span>`;
+    : `<span class="badge bad">učím sa · ${s.streak}/${MASTER} správne</span>`;
 
   container.innerHTML = `
     <div class="card">
@@ -204,9 +214,8 @@ document.addEventListener('keydown', e => keyHandler && keyHandler(e));
 
 // ---------- views ----------
 function counts() {
-  const all = Q.length, seen = Q.filter(q => progress[q.id]).length, m = Q.filter(mastered).length;
-  const weak = Q.filter(q => progress[q.id] && !mastered(q)).length;
-  return { all, seen, m, weak };
+  const p = pool();
+  return { all: p.length, m: p.filter(mastered).length, l: p.filter(learning).length, n: p.filter(isNew).length };
 }
 
 function viewHome() {
@@ -218,9 +227,9 @@ function viewHome() {
       <div class="progress"><div style="width:${(100 * c.m / c.all).toFixed(1)}%"></div></div>
       <div class="stats">
         <div class="stat"><b>${c.all}</b><span>otázok spolu</span></div>
-        <div class="stat"><b>${c.seen}</b><span>už videných</span></div>
-        <div class="stat"><b>${c.m}</b><span>naučených (${MASTER}× po sebe správne)</span></div>
-        <div class="stat"><b>${c.weak}</b><span>treba zopakovať</span></div>
+        <div class="stat"><b>${c.n}</b><span>nových</span></div>
+        <div class="stat"><b>${c.l}</b><span>učím sa (pomýlené)</span></div>
+        <div class="stat"><b>${c.m}</b><span>naučených</span></div>
       </div>
       <div class="actions">
         <button class="primary" data-go="learn">Začať učenie</button>
@@ -229,39 +238,36 @@ function viewHome() {
     </div>
     <div class="card">
       <h3 style="margin-top:0">Nastavenia</h3>
-      <label class="chk"><input type="checkbox" id="sWeak" ${settings.onlyWeak ? 'checked' : ''}> Pri učení preskakovať už naučené otázky</label>
       <label class="chk"><input type="checkbox" id="sCards" ${settings.includeCards ? 'checked' : ''}> Zahrnúť otázky bez možností (len odpoveď, „kartičky“)</label>
       <label class="chk"><input type="checkbox" id="sShuf" ${settings.shuffleOpts ? 'checked' : ''}> Zamiešať poradie možností</label>
       <div class="actions"><button id="reset">Vymazať môj postup</button></div>
+      <p class="muted" style="font-size:14px"><b>Ako funguje učenie:</b> nové otázky idú v náhodnom poradí. Keď sa pomýliš,
+      otázka sa vráti po ${GAP} iných otázkach. Pomýlená otázka je naučená, keď ju zodpovieš ${MASTER}× po sebe správne
+      (ak ju vieš hneď napoprvé, je naučená rovno). Naučené otázky sa potom objavujú už len náhodne
+      a pri chybe sa vrátia medzi učené.</p>
       <p class="muted" style="font-size:14px">Postup sa ukladá len v tomto prehliadači (localStorage).
       Otázky sú vytiahnuté z <code>exam_otazky.zip</code> v repozitári. Správnosť odpovedí je prevzatá zo
       študentských vypracovaní, takže sa môže vyskytnúť chyba.</p>
     </div>`;
   app.querySelectorAll('[data-go]').forEach(b => b.onclick = () => go(b.dataset.go));
-  app.querySelector('#sWeak').onchange = e => { settings.onlyWeak = e.target.checked; saveSettings(); };
   app.querySelector('#sCards').onchange = e => { settings.includeCards = e.target.checked; saveSettings(); };
   app.querySelector('#sShuf').onchange = e => { settings.shuffleOpts = e.target.checked; saveSettings(); };
   app.querySelector('#reset').onclick = () => {
-    if (confirm('Naozaj vymazať celý postup?')) { progress = {}; save(); viewHome(); }
+    if (confirm('Naozaj vymazať celý postup?')) { progress = { n: 0, q: {} }; save(); viewHome(); }
   };
 }
 
 let session = { ok: 0, n: 0 };
 function viewLearn(prevId) {
-  const q = pickNext(prevId);
-  if (!q) {
-    keyHandler = null;
-    app.innerHTML = `<div class="card"><h2 style="margin-top:0">Hotovo 🎉</h2><p>Všetky otázky v aktuálnom výbere sú naučené.
-      Vypni v Prehľade „preskakovať naučené“, ak chceš opakovať všetko.</p></div>`;
-    return;
-  }
-  const c = counts();
+  const pick = pickNext(prevId);
+  if (!pick) { keyHandler = null; app.innerHTML = '<div class="card">Žiadne otázky.</div>'; return; }
+  const q = pick.q, c = counts();
   const box = document.createElement('div');
-  app.innerHTML = `<div class="meta"><span>Naučené ${c.m} / ${c.all}</span><span>Toto sedenie: ${session.ok} / ${session.n} správne</span></div>
+  app.innerHTML = `<div class="meta"><span>Nové ${c.n} · Učím sa ${c.l} · Naučené ${c.m} / ${c.all}</span><span>Toto sedenie: ${session.ok} / ${session.n} správne</span></div>
     <div class="progress"><div style="width:${(100 * c.m / c.all).toFixed(1)}%"></div></div>`;
   app.appendChild(box);
   renderQuestion(box, q, {
-    header: 'Učenie',
+    header: pick.why,
     onDone: correct => { session.n++; if (correct) session.ok++; viewLearn(q.id); }
   });
   window.scrollTo(0, 0);
@@ -281,6 +287,7 @@ function viewExam(restart) {
   renderQuestion(box, q, {
     header: `Test – otázka ${exam.i + 1} / ${exam.list.length}`,
     nextLabel: exam.i + 1 === exam.list.length ? 'Výsledok' : 'Ďalšia',
+    recordProgress: false,
     onDone: correct => { exam.results.push(correct); exam.i++; viewExam(); }
   });
   window.scrollTo(0, 0);
@@ -297,7 +304,7 @@ function examResult() {
 function listItem(q, result) {
   const s = st(q);
   const mark = result === undefined
-    ? ((!s.ok && !s.bad) ? '' : mastered(q) ? '<span class="badge ok">naučená</span>' : `<span class="badge bad">✓ ${s.ok} / ✗ ${s.bad}</span>`)
+    ? (isNew(q) ? '' : mastered(q) ? '<span class="badge ok">naučená</span>' : '<span class="badge bad">učím sa</span>')
     : (result ? '<span class="badge ok">správne</span>' : '<span class="badge bad">chyba</span>');
   return `<div class="list-item"><div><b>${esc(q.q)}</b> ${mark}</div>
     ${q.opts ? `<ul>${q.opts.map(o => `<li class="${o.c ? 'c' : 'w'}">${o.c ? '✓ ' : ''}${esc(o.t)}</li>`).join('')}</ul>`
@@ -308,14 +315,14 @@ function listItem(q, result) {
 function viewBrowse() {
   keyHandler = null;
   app.innerHTML = `<div class="card"><input type="search" id="search" placeholder="Hľadať v otázkach a odpovediach…">
-    <label class="chk"><input type="checkbox" id="weakOnly"> Len otázky, v ktorých robím chyby</label>
+    <label class="chk"><input type="checkbox" id="weakOnly"> Len otázky, ktoré sa práve učím (pomýlené)</label>
     <div class="muted" id="cnt" style="font-size:14px"></div></div><div class="card" id="list"></div>`;
   const inp = app.querySelector('#search'), weak = app.querySelector('#weakOnly');
   const fold = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
   const render = () => {
     const t = fold(inp.value.trim());
     const items = Q.filter(q => {
-      if (weak.checked && !(st(q).bad > 0 && !mastered(q))) return false;
+      if (weak.checked && !learning(q)) return false;
       if (!t) return true;
       return fold(q.q + ' ' + (q.answer || '') + ' ' + (q.opts || []).map(o => o.t).join(' ')).includes(t);
     });
