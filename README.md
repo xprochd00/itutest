@@ -7,7 +7,7 @@ Otázky sú vytiahnuté z `exam_otazky.zip`. V `questions.json` je 95 dôležit�
 Lokálne: `python3 -m http.server` v koreni repozitára a otvoriť http://localhost:8000.
 
 ## Funkcie
-- **Učenie** – nové otázky idú náhodne; pri chybe sa otázka vráti po 5 iných otázkach. Pomýlená otázka je naučená po 2 správnych odpovediach po sebe (správne napoprvé = naučená hneď). Naučené otázky sa potom pýtajú už len náhodne (~10 %), pri chybe sa vrátia medzi učené.
+- **Učenie** – nové otázky idú náhodne; pri chybe sa otázka vráti po 5 iných otázkach. Otázka je naučená po 2 správnych odpovediach po sebe (aj pri správnej odpovedi napoprvé príde ešte raz o 5 otázok). Naučené otázky sa potom pýtajú už len náhodne (~10 %), pri chybe sa vrátia medzi učené.
 - **Test (20)** – náhodný test z 20 otázok s vyhodnotením (neovplyvňuje postup v učení).
 - **Všetky otázky** – prehľad so správnymi odpoveďami a vyhľadávaním.
 - Postup sa ukladá v prehliadači (localStorage). Ovládanie klávesnicou: `1–9` výber, `Enter` kontrola / ďalšia, `A`/`N` pri kartičkách.

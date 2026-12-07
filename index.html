@@ -103,10 +103,9 @@ function record(q, correct) {
   const s = st(q), n = progress.n;
   if (correct) {
     s.ok++; s.streak++;
-    if (s.state === 'new') s.state = 'mastered';                 // hneď napoprvé správne
-    else if (s.state === 'learning') {
+    if (s.state !== 'mastered') {                                // aj nová otázka potrebuje 2× po sebe
       if (s.streak >= MASTER) s.state = 'mastered';
-      else s.due = n + GAP + 1;                                  // ešte raz o 5 otázok
+      else { s.state = 'learning'; s.due = n + GAP + 1; }        // ešte raz o 5 otázok
     }
   } else {
     s.bad++; s.streak = 0; s.state = 'learning';
@@ -228,7 +227,7 @@ function viewHome() {
       <div class="stats">
         <div class="stat"><b>${c.all}</b><span>otázok spolu</span></div>
         <div class="stat"><b>${c.n}</b><span>nových</span></div>
-        <div class="stat"><b>${c.l}</b><span>učím sa (pomýlené)</span></div>
+        <div class="stat"><b>${c.l}</b><span>učím sa</span></div>
         <div class="stat"><b>${c.m}</b><span>naučených</span></div>
       </div>
       <div class="actions">
@@ -242,8 +241,8 @@ function viewHome() {
       <label class="chk"><input type="checkbox" id="sShuf" ${settings.shuffleOpts ? 'checked' : ''}> Zamiešať poradie možností</label>
       <div class="actions"><button id="reset">Vymazať môj postup</button></div>
       <p class="muted" style="font-size:14px"><b>Ako funguje učenie:</b> nové otázky idú v náhodnom poradí. Keď sa pomýliš,
-      otázka sa vráti po ${GAP} iných otázkach. Pomýlená otázka je naučená, keď ju zodpovieš ${MASTER}× po sebe správne
-      (ak ju vieš hneď napoprvé, je naučená rovno). Naučené otázky sa potom objavujú už len náhodne
+      otázka sa vráti po ${GAP} iných otázkach. Otázka je naučená, keď ju zodpovieš ${MASTER}× po sebe správne
+      (aj keď ju vieš hneď napoprvé, príde ešte raz o ${GAP} otázok). Naučené otázky sa potom objavujú už len náhodne
       a pri chybe sa vrátia medzi učené.</p>
       <p class="muted" style="font-size:14px">Postup sa ukladá len v tomto prehliadači (localStorage).
       Otázky sú vytiahnuté z <code>exam_otazky.zip</code> v repozitári. Správnosť odpovedí je prevzatá zo
@@ -315,7 +314,7 @@ function listItem(q, result) {
 function viewBrowse() {
   keyHandler = null;
   app.innerHTML = `<div class="card"><input type="search" id="search" placeholder="Hľadať v otázkach a odpovediach…">
-    <label class="chk"><input type="checkbox" id="weakOnly"> Len otázky, ktoré sa práve učím (pomýlené)</label>
+    <label class="chk"><input type="checkbox" id="weakOnly"> Len otázky, ktoré sa práve učím</label>
     <div class="muted" id="cnt" style="font-size:14px"></div></div><div class="card" id="list"></div>`;
   const inp = app.querySelector('#search'), weak = app.querySelector('#weakOnly');
   const fold = s => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '');
