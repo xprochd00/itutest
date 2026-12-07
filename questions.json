@@ -1,0 +1,5276 @@
+[
+ {
+  "q": "Programovací jazyk QML:",
+  "opts": [
+   {
+    "t": "je založený na HASKELu.",
+    "c": false
+   },
+   {
+    "t": "syntakticky vycházi z CSS a javascriptu.",
+    "c": true
+   },
+   {
+    "t": "vycházi z jazyka Java a patentů firmy Oracle.",
+    "c": false
+   },
+   {
+    "t": "je variantou jazyka Squeak Smalltalk.",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 1
+ },
+ {
+  "q": "Zkratka WIMP v návrhu uživatelských rozhraní označuje:",
+  "opts": [
+   {
+    "t": "klasické paradigma grafických uživatelských rozhraní (Window, Icon, Menu, Pointer).",
+    "c": true
+   },
+   {
+    "t": "nově nastupující přístup k grafickým uživatelským rozhraním, pocházející z dotykových displejů (Wearable, Identifiable, Memorable, Progressive)",
+    "c": false
+   },
+   {
+    "t": "aktuální přístup k grafickým uživatelským rozhraním vzniklý díky GPU a velkým displejům (Wide screen, Indexed lists, Multitude of elements, Parallelism)",
+    "c": false
+   },
+   {
+    "t": "přístup k tvorbě grafických uživatelských rozhraní na mobilech (Wearable, Idiosyncratic,",
+    "c": false
+   },
+   {
+    "t": "Meaningful, Personizable)",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix"
+  ],
+  "id": 2
+ },
+ {
+  "q": "Síla WPF je v tom, že umožňuje logické dělení GUI na:",
+  "opts": [
+   {
+    "t": "programátorskou práci a manažerské procesy",
+    "c": false
+   },
+   {
+    "t": "síťovou komunikaci a lokální výpočty",
+    "c": false
+   },
+   {
+    "t": "definici vzhledu a chování",
+    "c": true
+   },
+   {
+    "t": "8 vrstev, z kterých každá má jasně definované své zaměření",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 3
+ },
+ {
+  "q": "XAML je:",
+  "opts": [
+   {
+    "t": "norma pro sestavování výsledného XML z více zdrojových (Assembly)",
+    "c": false
+   },
+   {
+    "t": "jazyk používaný pro definici GUI",
+    "c": true
+   },
+   {
+    "t": "součást frameworku Windows Forms",
+    "c": false
+   },
+   {
+    "t": "jazyk běžně používaný pro definování GUI web stránek",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 4
+ },
+ {
+  "q": "Animace v Material Design:",
+  "opts": [
+   {
+    "t": "Jsou důležitou součástí doporučení a mají se používat.",
+    "c": true
+   },
+   {
+    "t": "Se nedoporučují, protože ruší uživatele a zbytečně konzumují výpočetní prostředky.",
+    "c": false
+   },
+   {
+    "t": "Může tvůrce aplikace použít, ale musí v nastavení aplikace umožnit jejich vypnutí, aby uživatele nerušily.",
+    "c": false
+   },
+   {
+    "t": "Jsou přípustné, ale pouze v oblasti geometrie, ne v oblasti barev, textur nebo stínování.",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 5
+ },
+ {
+  "q": "Device context ve WinAPI obecně reprezentuje:",
+  "opts": [
+   {
+    "t": "Okno systému Windows",
+    "c": false
+   },
+   {
+    "t": "Abstraktní objekt pro sjednocení vykreslování",
+    "c": true
+   },
+   {
+    "t": "Informace o stavu periferních zařízení",
+    "c": false
+   },
+   {
+    "t": "Frontu zpráv systému Windows",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 6
+ },
+ {
+  "q": "Podstatou asynchronní komunikace u technologie AJAX je",
+  "opts": [
+   {
+    "t": "Spojení mezi klientem a serverem je udržováno neustále otevřené.",
+    "c": false
+   },
+   {
+    "t": "Server může sám iniciovat spojení s klientem, například při příchodu nové zprávy do chatu, kterou mu tak ihned pošle.",
+    "c": false
+   },
+   {
+    "t": "Klient nečeká na dokončení přenosu a umožňuje uživateli mezitím nadále se stránkou pracovat.",
+    "c": true
+   },
+   {
+    "t": "Klient může přijmout pouze hlavičku odpovědi a podle ní se dále rozhodnout, zda má zájem i o data v těle.",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)",
+   "2013-16"
+  ],
+  "id": 7
+ },
+ {
+  "q": "Qwidget je",
+  "opts": [
+   {
+    "t": "základní grafické primitivum v Qt",
+    "c": true
+   },
+   {
+    "t": "základní nevizuální třída v Qt",
+    "c": false
+   },
+   {
+    "t": "třída reprezentující data v návrhovém vzoru MVC",
+    "c": false
+   },
+   {
+    "t": "nástroj využívaný při překladu Qt",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)",
+   "2013-16"
+  ],
+  "id": 8
+ },
+ {
+  "q": "Která z následujících situací není vhodná pro použití technologie AJAX?",
+  "opts": [
+   {
+    "t": "Automatické periodické obnovování venkovní teploty zobrazené na webové stránce.",
+    "c": false
+   },
+   {
+    "t": "Bude tak vždy zobrazena aktuální teplota.",
+    "c": false
+   },
+   {
+    "t": "Zobrazení menu webového portálu, které je na každé stránce stejné. Abychom jej tedy nemuseli na každé měnit zvlášť, uložíme jej na server a po načtení stránky zobrazíme",
+    "c": true
+   },
+   {
+    "t": "AJAXem.",
+    "c": true
+   },
+   {
+    "t": "Našeptávač u vyhledávání, kdy jsou uživateli průběžně navrhovány možnosti, jak píše.",
+    "c": false
+   },
+   {
+    "t": "Průběžné ukládání (na pozadí) rozepsané zprávy v online e-mailovém klientovi.",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix"
+  ],
+  "id": 9
+ },
+ {
+  "q": "Modální dialogové okno:",
+  "opts": [
+   {
+    "t": "Umožňuje vrátit řízení nadřazené aplikaci i když není uzavřené",
+    "c": false
+   },
+   {
+    "t": "Znemožní pracovat s libovolnou aplikací v systému, dokud není uzavřeno",
+    "c": false
+   },
+   {
+    "t": "Nemůže být nikdy zobrazeno, běží vždy na pozadí",
+    "c": false
+   },
+   {
+    "t": "Neumožňuje pokračovat nadřazené aplikaci, dokud není uzavřeno",
+    "c": true
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)",
+   "2013-16"
+  ],
+  "id": 10
+ },
+ {
+  "q": "Překreslování oken ve Windows se děje:",
+  "opts": [
+   {
+    "t": "jedině na základě volání API funkce onPaint",
+    "c": false
+   },
+   {
+    "t": "vždy co nejrychleji jak je to možné (před ostatními thready)",
+    "c": false
+   },
+   {
+    "t": "obvykle na základě příjmu zprávy (WM_PAINT)",
+    "c": true
+   },
+   {
+    "t": "jedině na základě volání API funkce UpdateWindow",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 11
+ },
+ {
+  "q": "Pokud objektu XmlHttpRequest nastavíme jeho atribut \"onreadystatechange = lion\"",
+  "opts": [
+   {
+    "t": "V atributu onreadystatechange bude uložen řetězec lion.",
+    "c": false
+   },
+   {
+    "t": "Prohlížeč přestane zobrazovat načtenou stránku, protože za lion chybí (), aby se jednalo o přiřazení funkce.",
+    "c": false
+   },
+   {
+    "t": "Při každé změně stavu HttpRequestObject se zavolá funkce s názvem lion, pokud daná funkce existuje.",
+    "c": true
+   },
+   {
+    "t": "Nic se nestane. U přiřazení funkce lion chybí (), ale Javascript tuto chybu ignoruje.",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 12
+ },
+ {
+  "q": "Jaké jsou vlastnosti GTK platformy (jaká tvrzení platí)?",
+  "opts": [
+   {
+    "t": "řízené událostmi",
+    "c": true
+   },
+   {
+    "t": "více-platformní",
+    "c": true
+   },
+   {
+    "t": "pouze pro Linux platformy",
+    "c": false
+   },
+   {
+    "t": "řízené místem v programu",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 13
+ },
+ {
+  "q": "Pilotní testování je/slouží k:",
+  "opts": [
+   {
+    "t": "Zjištění problému, nejasností, nevhodně položených otázek",
+    "c": true
+   },
+   {
+    "t": "Nacvičení technik pro sběr dat",
+    "c": true
+   },
+   {
+    "t": "Sběr dat na rozsáhlém vzorku cílové skupiny",
+    "c": false
+   },
+   {
+    "t": "Menší studie, pomůže se poučit z chyb před provedením hlavní studie",
+    "c": true
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 14
+ },
+ {
+  "q": "Diagram případů užití (use case diagram) při návrhu uživatelského rozhraní umožňuje identifikovat:",
+  "opts": [
+   {
+    "t": "Typické záměry uživatele s aplikací a situace, kdy uživatel aplikaci používá.",
+    "c": true
+   },
+   {
+    "t": "Základní funkční bloky programu (např. Přihlášení, výpis všech položek, přidání položky, atp.).",
+    "c": false
+   },
+   {
+    "t": "Zanoření jednotlivých funkcí programu do sebe a jejich vzájemné vztahy.",
+    "c": false
+   },
+   {
+    "t": "Pořadí, v jakém uživatel bude používat jednotlivé prvky uživatelského rozhraní.",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 15
+ },
+ {
+  "q": "Součástí Qt toolkitu je nástroj na tvorbu GUI, který se jmenuje:",
+  "opts": [
+   {
+    "t": "glade",
+    "c": false
+   },
+   {
+    "t": "xmkmf",
+    "c": false
+   },
+   {
+    "t": "designer",
+    "c": true
+   },
+   {
+    "t": "Builder",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 16
+ },
+ {
+  "q": "Do pravidel dobrého návrhu uživatelského rozhraní patří:",
+  "opts": [
+   {
+    "t": "respektování pracovních postupů",
+    "c": true
+   },
+   {
+    "t": "transparentní provádění akcí, kdy akce nelze přerušit či vrátit zpět",
+    "c": false
+   },
+   {
+    "t": "uživatel si musí rozhraní dobře pamatovat",
+    "c": false
+   },
+   {
+    "t": "zpětná vazba o průběhu akce",
+    "c": true
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 17
+ },
+ {
+  "q": "Při stisku klávesy se ve Windows zašle zpráva:",
+  "opts": [
+   {
+    "t": "oknu, nad kterým se nachází myší kursor",
+    "c": false
+   },
+   {
+    "t": "všem aplikacím",
+    "c": false
+   },
+   {
+    "t": "oknu aplikace, které má \"focus\" (je na ně \"zaostřeno\" a má zvýrazněný nadpis)",
+    "c": true
+   },
+   {
+    "t": "aplikacím, které se zaregistrovaly k odběru zpráv z klávesnice",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 18
+ },
+ {
+  "q": "Které tvrzení o formátu JSON JE pravdivé?",
+  "opts": [
+   {
+    "t": "Jedná se o podmnožinu Javascriptu, proto jej lze použít pouze v tomto jazyce.",
+    "c": false
+   },
+   {
+    "t": "Při jeho zpracování funkcí eval v Javascriptu je automaticky provedeno ošetření proti spuštění nebezpečného kódu, který by v datech mohl být obsažen.",
+    "c": false
+   },
+   {
+    "t": "Jeho syntaxe téměř odpovídá jazyku Javascript, ale v některých detailech se liší, proto obecně k jeho zpracování parser Javascriptu použít nelze.",
+    "c": false
+   },
+   {
+    "t": "Oproti formátu XML je úspornější, co se týče množství potřebných znaků pro popis stejné struktury dat.",
+    "c": true
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 19
+ },
+ {
+  "q": "Mezi výhody využití technologie AJAX na klientovi patří",
+  "opts": [
+   {
+    "t": "Konzistentní podpora mezi všemi prohlížeči, narozdíl od jiných technologií pro asynchronní komunikaci.",
+    "c": false
+   },
+   {
+    "t": "Snížení počtu dotazů na server.",
+    "c": false
+   },
+   {
+    "t": "Jednodušší programování obsluhy událostí na klientovi.",
+    "c": false
+   },
+   {
+    "t": "Možnost aktualizovat pouze část stránky daty ze serveru.",
+    "c": true
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 20
+ },
+ {
+  "q": "Jaké layouty se nacházejí ve WPF:",
+  "opts": [
+   {
+    "t": "Grid, StackPanel, RelativePanel",
+    "c": false
+   },
+   {
+    "t": "Grid, Canvas, VisualStateGroup, BoxLayout",
+    "c": false
+   },
+   {
+    "t": "Grid, StackPanel, Canvas, DockPanel",
+    "c": true
+   },
+   {
+    "t": "Grid, DockPanel, WrapLayoutPanel",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 21
+ },
+ {
+  "q": "Při prototypování GUI je validace a verifikace vhodná pro zjištění:",
+  "opts": [
+   {
+    "t": "finanční náročnost vývoje produktu",
+    "c": false
+   },
+   {
+    "t": "chyb v implementaci funkcí produktu",
+    "c": false
+   },
+   {
+    "t": "početu použitých příkazů",
+    "c": true
+   },
+   {
+    "t": "frekvence užívání nápovědy",
+    "c": true
+   },
+   {
+    "t": "kolikrát rozhraní zmátlo uživatele",
+    "c": true
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 22
+ },
+ {
+  "q": "Qt Quick (vyberte správné tvrzení)",
+  "opts": [
+   {
+    "t": "je knihovna pro rychlé předávání zpráv mezi aplikacemi",
+    "c": false
+   },
+   {
+    "t": "obsahuje jazyk podobný CSS pro návrh uživatelského rozhraní",
+    "c": true
+   },
+   {
+    "t": "je podpora přehrávání audio a video souborů ve formátu QuickTime",
+    "c": false
+   },
+   {
+    "t": "je rozšíření Qt (wrapper) pro akcelerovanou grafiku (OpenGL)",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 23
+ },
+ {
+  "q": "V Qt se zpravidla pro vytvoření makefile a následný překlad projektu používá:",
+  "opts": [
+   {
+    "t": "imake",
+    "c": false
+   },
+   {
+    "t": "qmake",
+    "c": true
+   },
+   {
+    "t": "xmkmf",
+    "c": false
+   },
+   {
+    "t": "qt designer",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 24
+ },
+ {
+  "q": "Qt Quick je/jsou:",
+  "opts": [
+   {
+    "t": "sadu základních stavebních kamenů GUI jako například obdelník nebo oblast myši.",
+    "c": true
+   },
+   {
+    "t": "algoritmy pro zrychlené vykreslování uživatelského rozhraní přes DirectX.",
+    "c": false
+   },
+   {
+    "t": "je nástoj pro profiling (ladění výkonu), který je součástí Qt",
+    "c": false
+   },
+   {
+    "t": "nástroj zaměřený na unit testing uživatelských rozhraní.",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 25
+ },
+ {
+  "q": "Jaké vlastnosti má materiál v pojetí Material Design?",
+  "opts": [
+   {
+    "t": "Je plochý, má tloušťku 1dp, nejde ohýbat, může měnit svůj tvar v rovině, může se pohybovat vertikálně.",
+    "c": true
+   },
+   {
+    "t": "Je plochý, nekonečně tenký, zachovává svůj tvar až na měřítko, může se pohybovat vertikálně.",
+    "c": false
+   },
+   {
+    "t": "Je plochý nebo prohnutý, má nezápornou tloušťku, může měnit svůj tvar a tloušťku, může se pohybovat vertikálně.",
+    "c": false
+   },
+   {
+    "t": "Je plochý, má konstantní tloušťku, ohýbat/přehýbat se může pouze pokud je nejvyšším materiálem na obrazovce, vertikální pozice je daná pořadím (order) materiálů.",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "note": "Za nesprávné odpovědi: Je plochý, má konstantní tloušťku, ohýbat/přehýbat se může pouze pokud je nejvyšším materiálem na obrazovce, vertikální pozice je daná pořadím (order) materiálů. (- 33,3%)",
+  "id": 26
+ },
+ {
+  "q": "Při stisku a následném uvolnění klávesy 'a' se ve Windows generuje:",
+  "opts": [
+   {
+    "t": "čtveřice zpráv (dvě při stisku, dvě při uvolnění) s informacemi o kódu klávesy a o znaku",
+    "c": false
+   },
+   {
+    "t": "výjimka, Windows se pak ukončí",
+    "c": false
+   },
+   {
+    "t": "jen zpráva s ASCII kódem stisknuté klávesy",
+    "c": false
+   },
+   {
+    "t": "trojice zpráv s informací o stisku, uvolnění a kódu klávesy",
+    "c": true
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)",
+   "2013-16"
+  ],
+  "id": 27
+ },
+ {
+  "q": "Návrhový vzor MVC je:",
+  "opts": [
+   {
+    "t": "Minimal Visual Concensus - každý vizuální prvek (např. tlačítko) dělá pouze nejnutnější funkce",
+    "c": false
+   },
+   {
+    "t": "Multimodal Virtual Command - abstraktní rozhraní pro zpracování příkazu v různých případech",
+    "c": false
+   },
+   {
+    "t": "Mutual Vector Coordination - optimální spolupráce vektorů reprezentující pole",
+    "c": false
+   },
+   {
+    "t": "Model View Controller - data jsou oddělené od jejich reprezentace",
+    "c": true
+   }
+  ],
+  "src": [
+   "19-20 xenix"
+  ],
+  "id": 28
+ },
+ {
+  "q": "Wireframes v návrhu (mobilních) uživatelských rozhraní jsou:",
+  "opts": [
+   {
+    "t": "Typicky rukou na papír kreslené prvotní návrhy rozložení obrazovek a dalších prvků UI.",
+    "c": true
+   },
+   {
+    "t": "Struktury pomocných tříd a objektů umožňující vzájemnou komunikaci a persistenci hlavních konstrukcí programu realizujícího uživatelské rozhraní.",
+    "c": false
+   },
+   {
+    "t": "Přístup oddělující vzhled uživatelského rozhraní (grafický design, rozložení prvků, reakce na změny rozlišení a orientace displeje, atp.) od programu obsluhujícího události.",
+    "c": false
+   },
+   {
+    "t": "Obvyklé prvky uživatelského rozhraní doporučené výrobcem platformy, obdoba návrhových vzorů v programování.",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 29
+ },
+ {
+  "q": "Kdy je správné nastavovat vlastnost (property) DataContext u cíle data bindingu ve WPF (Windows Presentation Foundation)?",
+  "opts": [
+   {
+    "t": "vždy, když se v datovém zdroji změnila data",
+    "c": false
+   },
+   {
+    "t": "vždy, když chceme překreslit cíl data bindingu",
+    "c": false
+   },
+   {
+    "t": "jen jednou nebo pokud chceme čerpat data z jiného datového zdroje než z aktuálně nastaveného",
+    "c": true
+   },
+   {
+    "t": "nejlépe nikdy, ušetří se tím čas a peníze",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 30
+ },
+ {
+  "q": "Device context je:",
+  "opts": [
+   {
+    "t": "abstrakce pro sjednocení služeb polohovacích zařízení",
+    "c": false
+   },
+   {
+    "t": "\"zlatá pravidla\" pro přípravu grafických rozhraní",
+    "c": false
+   },
+   {
+    "t": "API ke grafickým akcelerátorům",
+    "c": false
+   },
+   {
+    "t": "datová struktura využívaná ve Windows pro grafický výstup",
+    "c": true
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 31
+ },
+ {
+  "q": "QML je:",
+  "opts": [
+   {
+    "t": "knihovna pro strojové učení Qt Machine Learning.",
+    "c": false
+   },
+   {
+    "t": "část Qt pro vykreslování HTML stránek.",
+    "c": false
+   },
+   {
+    "t": "přizpůsobení Qt pro funkcionální programovací jazyk ML (podobně jako PyQT pro",
+    "c": false
+   },
+   {
+    "t": "Python).",
+    "c": false
+   },
+   {
+    "t": "deklarativní programovací jazyk pro rychlé prototypování uživatelských rozhraní.",
+    "c": true
+   }
+  ],
+  "src": [
+   "19-20 xenix"
+  ],
+  "id": 32
+ },
+ {
+  "q": "Zprávy se ve Windows:",
+  "opts": [
+   {
+    "t": "zasílají z programu do periferních zařízení",
+    "c": false
+   },
+   {
+    "t": "ruší automaticky pokud je program \"zaneprázdněn\"",
+    "c": false
+   },
+   {
+    "t": "přednostně vyřizují programy před jinou činností",
+    "c": false
+   },
+   {
+    "t": "používají (mimo jiné) jako prostředek předávání údajů od klávesnice a myší",
+    "c": true
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 33
+ },
+ {
+  "q": "Funkce nastavená pro obsluhu události readystatechange objektu XmlHttpRequest je volána",
+  "opts": [
+   {
+    "t": "Právě jednou - při dokončení komunikace, kdy už s daty lze pracovat.",
+    "c": false
+   },
+   {
+    "t": "Nejvýše jednou - při dokončení komunikace, ale v případě chyby nebude zavolána.",
+    "c": false
+   },
+   {
+    "t": "Obecně vícekrát v průběhu komunikace.",
+    "c": true
+   },
+   {
+    "t": "Objekt XmlHttpRequest takovou událost nevyvolává.",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 34
+ },
+ {
+  "q": "Na zvolený prvek uživatelského rozhraní (tzv. Widget) je použito rozložení (angl. Layout). Tímto nastavením se obvykle snažíme ovlivnit hlavně velikost a pozici prvků:",
+  "opts": [
+   {
+    "t": "v jeho okolí (jeho sourozenců ve stromové hierarchii)",
+    "c": false
+   },
+   {
+    "t": "uvitř daného prvku (dceřiných prvků ve stromové hierarchii)",
+    "c": true
+   },
+   {
+    "t": "vně v rámci daného okna (přímo nadřazených prvků ve stromové hierarchii)",
+    "c": false
+   },
+   {
+    "t": "vně včetně ostatních oken zobrazených na obrazovce",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 35
+ },
+ {
+  "q": "Mezi výhody použití technologie AJAX NEpatří",
+  "opts": [
+   {
+    "t": "Udržení stavu webové stránky v prohlížeči.",
+    "c": false
+   },
+   {
+    "t": "Zrychlení odezvy UI prohlížeče.",
+    "c": false
+   },
+   {
+    "t": "Snížení množství přenesených dat.",
+    "c": false
+   },
+   {
+    "t": "Jednodušší vývoj webových aplikací.",
+    "c": true
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)",
+   "2013-16"
+  ],
+  "id": 36
+ },
+ {
+  "q": "Které kroky obsahuje proces návrhu GUI:",
+  "opts": [
+   {
+    "t": "Sběr a analýza potřeb uživatelů",
+    "c": true
+   },
+   {
+    "t": "Návrh GUI",
+    "c": true
+   },
+   {
+    "t": "Tvorba prototypů a iterace (úpravy)",
+    "c": true
+   },
+   {
+    "t": "Implementace",
+    "c": true
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 37
+ },
+ {
+  "q": "Jaký je správný postup pro nastavení kreslení perem určité barvy ve WinAPI:",
+  "opts": [
+   {
+    "t": "voláním funkce SetPenColor() se nastaví parametry aktuálního pera",
+    "c": false
+   },
+   {
+    "t": "v konstruktoru pera při vytvoření se nastaví parametry aktuálního pera",
+    "c": false
+   },
+   {
+    "t": "vytvořením pera pomocí CreatePen() a jeho nastavením pomocí funkce",
+    "c": true
+   },
+   {
+    "t": "SelectObject()",
+    "c": true
+   },
+   {
+    "t": "neni nutné vytvářet pero, barvu je možné nastavit přimo pomocí parametrů kreslící funkce",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix"
+  ],
+  "id": 38
+ },
+ {
+  "q": "Konvertery ve WPF se používají na:",
+  "opts": [
+   {
+    "t": "změnu dat z jednoho typu na jiný při jejich zobrazování",
+    "c": true
+   },
+   {
+    "t": "změnu dat z jednoho typu na jiný při jejich přenosu přes síť",
+    "c": false
+   },
+   {
+    "t": "ukládání velkého množství dat, zejména při nestrukturovaných datech",
+    "c": false
+   },
+   {
+    "t": "ukládáni a zpracování dat, zejména při jejich zpracování ve více vláknech",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 39
+ },
+ {
+  "q": "Responzivní design u webových uživatelských rozhraní znamená",
+  "opts": [
+   {
+    "t": "Neblokující zajištění komunikace se serverem",
+    "c": false
+   },
+   {
+    "t": "Plynulá reakce vzhledu GUI na parametry zobrazení",
+    "c": true
+   },
+   {
+    "t": "Přenos náročných výpočtů na pozadí, aby prohlížeč nebyl blokován",
+    "c": false
+   },
+   {
+    "t": "Implementace různých stylů webové stránky, mezi kterými může uživatel přepínat",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 40
+ },
+ {
+  "q": "Qt Resources umožňuje:",
+  "opts": [
+   {
+    "t": "získat dokumentaci k jednotlivým prvkům GUI v knihovně Qt",
+    "c": false
+   },
+   {
+    "t": "při překladu vložit do výsledného programu (například exe souboru) datové soubory (obrázky, qml, lokalizace, atd.)",
+    "c": true
+   },
+   {
+    "t": "přistupovat ke všem prvkům GUI v knihovně Qt jednotným způsobem (pomocí ukazatele na objekt třídy QVariant)",
+    "c": false
+   },
+   {
+    "t": "ladění výkonu aplikace (tzv. profiling)",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)",
+   "2025/26"
+  ],
+  "id": 41
+ },
+ {
+  "q": "Jak se projeví nastavení barvy štětce při kreslení čáry pomocí funkce LineTo() ve WinAPI:",
+  "opts": [
+   {
+    "t": "vykreslená čára bude mít barvu nastaveného štětce",
+    "c": false
+   },
+   {
+    "t": "pokud se opakovaným voláním funkce LineTo() nakreslí uzavřený objekt, bude vyplněn barvou štětce",
+    "c": false
+   },
+   {
+    "t": "nebude mít žádný efekt",
+    "c": true
+   },
+   {
+    "t": "pokud bude čára širší než dva pixely, bude barva štětce použita na její vnitřní část",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)",
+   "2013-16"
+  ],
+  "id": 42
+ },
+ {
+  "q": "Tabulky kaskádových stylů (Cascading Style Sheets) slouží",
+  "opts": [
+   {
+    "t": "k tvorbě dynamických stránek v jazyce DHTML",
+    "c": false
+   },
+   {
+    "t": "k popisu funkcí jednotlivých elemetů napsaných ve značkovacích jazycích HTML,",
+    "c": false
+   },
+   {
+    "t": "XHTML nebo XML",
+    "c": false
+   },
+   {
+    "t": "k popisu způsobu zobrazení stránek napsaných ve značkovacích jazycích HTML,",
+    "c": true
+   },
+   {
+    "t": "XHTML nebo XML",
+    "c": true
+   },
+   {
+    "t": "nástroj pro tvorbu tabulek v HTML",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix"
+  ],
+  "id": 43
+ },
+ {
+  "q": "Čím je vykreslování WPF (Windows Presentation Foundation) komponent (a kompozitních efektů ve Windows) akcelerováno?",
+  "opts": [
+   {
+    "t": "OpenGL",
+    "c": false
+   },
+   {
+    "t": "Direct3D",
+    "c": true
+   },
+   {
+    "t": "CUDA",
+    "c": false
+   },
+   {
+    "t": "XNA",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 44
+ },
+ {
+  "q": "WPF (Windows Presentation Foundation) je:",
+  "opts": [
+   {
+    "t": "framework na tvorbu desktopových aplikací",
+    "c": true
+   },
+   {
+    "t": "framework na tvorbu aplikací pro chytré hodinky",
+    "c": false
+   },
+   {
+    "t": "knihovna na přenos kódu z jedné knihovny do druhé",
+    "c": false
+   },
+   {
+    "t": "knihovna pro síťovou komunikaci",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 45
+ },
+ {
+  "q": "Qt controls je:",
+  "opts": [
+   {
+    "t": "nástroj pro přehrávání zvuku",
+    "c": false
+   },
+   {
+    "t": "předpřipravené základní prvky (jako například tlačítka, rozbalovací menu) vytvořené pro jazyk QML",
+    "c": true
+   },
+   {
+    "t": "Qt API pro vytváření ovladačů k hardware",
+    "c": false
+   },
+   {
+    "t": "rozhraní pro herní zařízení (například Wii-mote nebo Kinect)",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 46
+ },
+ {
+  "q": "Data ve formátu JSON pomocí JavaScriptu NELZE zpracovat",
+  "opts": [
+   {
+    "t": "Využitím parseru HTML v prohlížeči a procházením pomocí rozhraní DOM.",
+    "c": true
+   },
+   {
+    "t": "Aplikací vhodného regulárního výrazu, protože je JavaScript nativně nepodporuje.",
+    "c": false
+   },
+   {
+    "t": "Zavoláním parseru JSON obvykle vestavěného v prohlížeči.",
+    "c": false
+   },
+   {
+    "t": "Zavoláním interpretu JavaScriptu a přístupem pomocí jeho vlastní syntaxe.",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 47
+ },
+ {
+  "q": "Qt rozšiřuje C++ pomocí meta object compileru o následující",
+  "opts": [
+   {
+    "t": "slots, signals, Q_OBJECT, Q_PROPERTY",
+    "c": true
+   },
+   {
+    "t": "slots, signals, q_meta_undef_gtk_param",
+    "c": false
+   },
+   {
+    "t": "g_object_get(...);, g_object_set(...);",
+    "c": false
+   },
+   {
+    "t": "o nic",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)",
+   "2013-16"
+  ],
+  "id": 48
+ },
+ {
+  "q": "Jaké jsou principy zajištění použitelnosti GUI?",
+  "opts": [
+   {
+    "t": "Pochopitelnost – míra úsilí potřebná k naučení se pracovat se systémem",
+    "c": true
+   },
+   {
+    "t": "Flexibilita – zajištění více způsobů, jak si uživatel se systémem vyměňují informace",
+    "c": true
+   },
+   {
+    "t": "Robusnost – kolik podpory systém dává uživateli, aby dosáhl svých cílů",
+    "c": true
+   },
+   {
+    "t": "Funkčnost – zajištění okamžitého využití všech funkcí systému, aby byl systém zcela využit",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 49
+ },
+ {
+  "q": "Přímá manipulace s objekty u GUI definuje:",
+  "opts": [
+   {
+    "t": "viditelnost akcí a průběhů",
+    "c": true
+   },
+   {
+    "t": "okamžitou odezvu a průběh akcí",
+    "c": true
+   },
+   {
+    "t": "jednotlivé akce jsou nevratné",
+    "c": false
+   },
+   {
+    "t": "rozložení prvků GUI",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "note": "Za nesprávné odpovědi: jednotlivé akce jsou nevratné (-50%)",
+  "id": 50
+ },
+ {
+  "q": "Která datová struktura nejlépe odpovídá popisu webové stránky pomocí DOM (Document Object Model)?",
+  "opts": [
+   {
+    "t": "Lineární seznam.",
+    "c": false
+   },
+   {
+    "t": "Strom.",
+    "c": true
+   },
+   {
+    "t": "Hashovací tabulka.",
+    "c": false
+   },
+   {
+    "t": "Pole.",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)",
+   "2013-16"
+  ],
+  "id": 51
+ },
+ {
+  "q": "Stav kláves na klávesnici a myši lze ve Windows zjistit:",
+  "opts": [
+   {
+    "t": "pouze ze zpráv přicházejících od myši a klávesnice",
+    "c": false
+   },
+   {
+    "t": "z parametrů zpráv od klávesnice a myši a/nebo voláním API funkcí",
+    "c": true
+   },
+   {
+    "t": "až po uplynutí „timeout“ v řádu stovek milisekund od události",
+    "c": false
+   },
+   {
+    "t": "jen prostřednictvím API funkcí",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "note": "Za nesprávné odpovědi: pouze ze zpráv přicházejících od myši a klávesnice (-33%)",
+  "id": 52
+ },
+ {
+  "q": "Interaktivní reakce webové stránky pomocí jazyka JavaScript programujeme",
+  "opts": [
+   {
+    "t": "Nastavením funkcí pro obsluhu událostí jednotlivých prvků stránky.",
+    "c": true
+   },
+   {
+    "t": "Vytvořením jednotné smyčky zpráv a rozvětvením kódu dle typu události.",
+    "c": false
+   },
+   {
+    "t": "Přepsáním funkce dispatchEvent třídy document.",
+    "c": false
+   },
+   {
+    "t": "Deklarací vhodně pojmenovaných funkcí interpret sám zajistí, aby se volaly při vzniku dané události.",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 53
+ },
+ {
+  "q": "Technologie AJAX umožňuje",
+  "opts": [
+   {
+    "t": "efektivní navigaci v rámci DOM (Document Object Model)",
+    "c": false
+   },
+   {
+    "t": "neblokující komunikaci klienta se serverem",
+    "c": true
+   },
+   {
+    "t": "asynchroní práci s lokálními daty",
+    "c": false
+   },
+   {
+    "t": "dynamickou vizuální změnu grafických elementů",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 54
+ },
+ {
+  "q": "Qobject je",
+  "opts": [
+   {
+    "t": "základní grafické primitivum v Qt",
+    "c": false
+   },
+   {
+    "t": "základní nevizuální třída v Qt",
+    "c": true
+   },
+   {
+    "t": "třída reprezentující data v návrhovém vzoru MVC",
+    "c": false
+   },
+   {
+    "t": "nástroj využívaný při překladu Qt",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)",
+   "2013-16"
+  ],
+  "id": 55
+ },
+ {
+  "q": "Pro správnou funkci TwoWay data bindingu ve WPF je nutné implementovat rozhraní:",
+  "opts": [
+   {
+    "t": "INotifyPropertyIsChanging",
+    "c": true
+   },
+   {
+    "t": "INotifyListChanged",
+    "c": false
+   },
+   {
+    "t": "INotifyObservableCollection",
+    "c": false
+   },
+   {
+    "t": "INotifyPropertyChanged",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 56
+ },
+ {
+  "q": "Který řádek obsahuje jen a pouze správné typy Data Bindingu WPF (Windows Presentation Foundation)?",
+  "opts": [
+   {
+    "t": "OneTime, OneWay, TwoWay",
+    "c": true
+   },
+   {
+    "t": "FirstTime, OneWay, ThreeWay",
+    "c": false
+   },
+   {
+    "t": "TwoWay, Disable, OneTime",
+    "c": false
+   },
+   {
+    "t": "OneTime, OnePath, TwoPath",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 57
+ },
+ {
+  "q": "Jaké informace jsou nutné pro zajištění práv testerů?",
+  "opts": [
+   {
+    "t": "Informovat je o průběhu testu a o využití informací",
+    "c": true
+   },
+   {
+    "t": "Informovat je, že nejsou hodnoceni oni jako testeři, ale je testován produkt.",
+    "c": true
+   },
+   {
+    "t": "Anonymní přístup",
+    "c": true
+   },
+   {
+    "t": "Jména osob prováděných test.",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 58
+ },
+ {
+  "q": "U režimu oken MDI (Multiple-Document Interface) platí, že",
+  "opts": [
+   {
+    "t": "lze pracovat s více objekty současně",
+    "c": true
+   },
+   {
+    "t": "v liště se objeví několik instancí aplikace",
+    "c": false
+   },
+   {
+    "t": "každé okno má své menu",
+    "c": false
+   },
+   {
+    "t": "nelze pracovat s jedním objektem z více pohledů",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)",
+   "2013-16"
+  ],
+  "id": 59
+ },
+ {
+  "q": "Komponenty jsou:",
+  "opts": [
+   {
+    "t": "moderním prostředkem tvorby rozhraní uvedené až s .NET prostředím",
+    "c": false
+   },
+   {
+    "t": "jediným prostředkem grafického výstupu ve Windows",
+    "c": false
+   },
+   {
+    "t": "moderním typem objektů, který je součástí C# a částečně Microsoft C++",
+    "c": false
+   },
+   {
+    "t": "prvkem rozhraní s parametry nastavitelnými již při návrhu rozhraní",
+    "c": true
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 60
+ },
+ {
+  "q": "Při zpracování událostí v Qt pro následující kód NEPLATÍ \"QObject::connect(&a, SIGNAL(valueChanged(int)), this, SLOT(setValue(int)));\"",
+  "opts": [
+   {
+    "t": "\"&a\" musí být vizuální komponenta",
+    "c": true
+   },
+   {
+    "t": "\"valueChanged(int)\" popisuje jen předávané proměnné. Její kód se generuje pomocí moc (Meta Object Compiler).",
+    "c": false
+   },
+   {
+    "t": "\"this\" je ukazatel na objekt, který má reagovat na událost",
+    "c": false
+   },
+   {
+    "t": "\"setValue(int)\" je metoda, jejíž kód se vykoná, když nastane událost (emit)",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 61
+ },
+ {
+  "q": "U návrhového vzoru MVC:",
+  "opts": [
+   {
+    "t": "je oddělený popis dat od popisu jejich zobrazení a manipulace s nimi je určena k převodu datové struktury na string, aby jí bylo možné zobrazit v komponentách typu textové pole nebo tabulka",
+    "c": true
+   },
+   {
+    "t": "se data neobalují do složitejších datových struktur, tak aby je bylo možné vykreslit přímo",
+    "c": false
+   },
+   {
+    "t": "jednotlivé modely vždy obsahují souřadnice bodů X,Y pro přímé zobrazení",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix"
+  ],
+  "id": 62
+ },
+ {
+  "q": "Při překladu programu v Qt se používají:",
+  "opts": [
+   {
+    "t": "pouze standardní překladač (gcc, visual studio).",
+    "c": false
+   },
+   {
+    "t": "v Qt se nic nepřekládá, knihovny jsou založeny pouze na interpretovaném jazyku",
+    "c": false
+   },
+   {
+    "t": "QML.",
+    "c": false
+   },
+   {
+    "t": "pouze samostatný překladač, který je součástí knihovny.",
+    "c": false
+   },
+   {
+    "t": "standardní překladač (gcc, visual studio nebo llvm clang), moc (Meta Object",
+    "c": true
+   },
+   {
+    "t": "Compiler), uic a QML se nepřekládá.",
+    "c": true
+   }
+  ],
+  "src": [
+   "19-20 xenix"
+  ],
+  "id": 63
+ },
+ {
+  "q": "Proč je technologie DOM (Document Object Model) důležitá pro tvorbu uživatelských rozhraní webových aplikací?",
+  "opts": [
+   {
+    "t": "Slouží pouze pro zobrazování dat přijatých asynchronně technologií AJAX.",
+    "c": false
+   },
+   {
+    "t": "Umožňuje nám měnit strukturu webové stránky za běhu.",
+    "c": true
+   },
+   {
+    "t": "Protože její implementace je ve všech prohlížečích stoprocentně kompatibilní.",
+    "c": false
+   },
+   {
+    "t": "Jiná technologie neumožňuje adresovat konkrétní prvky webové stránky.",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix",
+   "merge (tejd)"
+  ],
+  "id": 64
+ },
+ {
+  "q": "JavaScript je",
+  "opts": [
+   {
+    "t": "založený na jazyku Java, který prohlížeč zpracuje pomocí Java Virtual Machine interpretovaný jazyk užívaný především pro definování grafického vzhledu interaktivních prvků v HTML",
+    "c": false
+   },
+   {
+    "t": "interpretovaný jazyk užívaný především pro ovládání interaktivních prvků spouštěný klientem",
+    "c": true
+   },
+   {
+    "t": "interpretovaný jazyk užívaný především pro ovládání interaktivních prvků spouštěný serverem",
+    "c": false
+   }
+  ],
+  "src": [
+   "19-20 xenix"
+  ],
+  "id": 65
+ },
+ {
+  "q": "Co je charakteristické pro persony:",
+  "opts": [
+   {
+    "t": "bývají spojovány z uživatelskými cíly",
+    "c": true
+   },
+   {
+    "t": "obsahují demografické údaje",
+    "c": false
+   },
+   {
+    "t": "mapují chování lidí určité národnosti",
+    "c": false
+   },
+   {
+    "t": "fiktivní uživatelé reprezentující určitou skupinu uživatelů",
+    "c": true
+   }
+  ],
+  "src": [
+   "2025/26 nové",
+   "2025/26"
+  ],
+  "id": 66
+ },
+ {
+  "q": "Jaké jsou fáze vývoje mobilní aplikace?",
+  "opts": [
+   {
+    "t": "Rozhodnutí o platformě, naprogramování UI, naprogramování datového modelu",
+    "c": false
+   },
+   {
+    "t": "Definice případů užití, definice zabezpečení, definice datového modelu",
+    "c": false
+   },
+   {
+    "t": "Analýza případů užití, entit systému, návrh UI, prototyp, MVP",
+    "c": true
+   },
+   {
+    "t": "Prototyp, testování případů užití, návrh UI, připojení na backend",
+    "c": false
+   }
+  ],
+  "src": [
+   "2025/26 nové"
+  ],
+  "id": 67
+ },
+ {
+  "q": "Na co by se mohlo hodit v programu Figma použít auto layout?",
+  "opts": [
+   {
+    "t": "responzivní element",
+    "c": true
+   },
+   {
+    "t": "seřazení a zarovnání prvků",
+    "c": false
+   },
+   {
+    "t": "stylování komponent",
+    "c": false
+   },
+   {
+    "t": "vytváření komponent",
+    "c": false
+   }
+  ],
+  "src": [
+   "2025/26 nové",
+   "2025/26"
+  ],
+  "id": 68
+ },
+ {
+  "q": "Nemodální dialogové okno:",
+  "opts": [
+   {
+    "t": "Umožňuje vrátit řízení nadřazené aplikaci i když není uzavřené",
+    "c": true
+   },
+   {
+    "t": "Znemožní pracovat s libovolnou aplikací v systému, dokud není uzavřeno",
+    "c": false
+   },
+   {
+    "t": "Nemůže být nikdy zobrazeno, běží vždy na pozadí",
+    "c": false
+   },
+   {
+    "t": "Neumožňuje pokračovat v programu, dokud není uzavřeno",
+    "c": false
+   }
+  ],
+  "src": [
+   "2025/26 nové"
+  ],
+  "id": 69
+ },
+ {
+  "q": "Co je/jsou vývojové prostředí od firmy Apple pro tvorbu aplikací pro iOS:",
+  "opts": [
+   {
+    "t": "XCode",
+    "c": true
+   },
+   {
+    "t": "SwiftUl",
+    "c": false
+   },
+   {
+    "t": "VisualStudio",
+    "c": false
+   }
+  ],
+  "src": [
+   "2025/26 nové"
+  ],
+  "id": 70
+ },
+ {
+  "q": "Vyberte cílené úkoly, které by byly vhodné při testování klíčových úkolů aplikace:",
+  "opts": [
+   {
+    "t": "Jsi sportovec a chceš začít cvičit sérii 8 cviků s 10 sec pauzou.",
+    "c": true
+   },
+   {
+    "t": "Nastav svoji přezdívku na \"Máňa\"",
+    "c": true
+   },
+   {
+    "t": "Vyplň do tohoto formuláře číslo letenky, které ti přišlo na email.",
+    "c": false
+   },
+   {
+    "t": "Klikni na nastavení a uprav si profilovou fotku.",
+    "c": false
+   }
+  ],
+  "src": [
+   "2025/26 nové"
+  ],
+  "id": 71
+ },
+ {
+  "q": "Událostmi řízený přístup (program):",
+  "opts": [
+   {
+    "t": "Windows, na rozdíl od UNIXu (Linuxu) nepodporují",
+    "c": false
+   },
+   {
+    "t": "pro tvorbu uživatelských rozhraní výhodný není",
+    "c": false
+   },
+   {
+    "t": "pro tvorbu uživatelských rozhraní nelze použít",
+    "c": false
+   },
+   {
+    "t": "je výhodný pro tvorbu uživatelských rozhraní",
+    "c": true
+   }
+  ],
+  "src": [
+   "2025/26 nové",
+   "2025/26"
+  ],
+  "id": 72
+ },
+ {
+  "q": "Proč je DOM (Document Object Model) důležitý pro tvorbu uživatelských rozhraní webových aplikací?",
+  "opts": [
+   {
+    "t": "Umožňuje měnit strukturu webové stránky za běhu.",
+    "c": true
+   },
+   {
+    "t": "Umožňuje měnit obsah elementů webové stránky za běhu.",
+    "c": true
+   },
+   {
+    "t": "Udržuje asynchronní spojení s datovým modelem (aplikační vrstvou, např. na serveru) pomocí technologie AJAX.",
+    "c": false
+   },
+   {
+    "t": "Udržuje strukturu elementů HTML dokumentu v lineárním seznamu a je tedy snadné seznam prohledávat.",
+    "c": false
+   },
+   {
+    "t": "Umožňuje měnit vzhled a chování elementů webové stránky za běhu.",
+    "c": true
+   }
+  ],
+  "src": [
+   "2025/26 nové",
+   "2025/26"
+  ],
+  "id": 73
+ },
+ {
+  "q": "Jakým způsobem Ize spustit kód (Javacript) z HTML dokumentu?",
+  "opts": [
+   {
+    "t": "Navázáním funkce na událost prohlížeče (např. \"onclick\")",
+    "c": true
+   },
+   {
+    "t": "funkcí \"setFunction\", jejímž parametrem je jméno funkce",
+    "c": false
+   },
+   {
+    "t": "nastavením atributu \"onsubmit\" značky \"form\"",
+    "c": true
+   },
+   {
+    "t": "nastavením atributu \"href\" značky \"a\"",
+    "c": true
+   }
+  ],
+  "src": [
+   "2025/26 nové"
+  ],
+  "id": 74
+ },
+ {
+  "q": "Douglas Engelbart byl/platí o něm:",
+  "opts": [
+   {
+    "t": "hlavní vynálezce myši",
+    "c": true
+   },
+   {
+    "t": "vyvinul (se svým týmem) počítač s prvním GUI",
+    "c": true
+   },
+   {
+    "t": "průkopník v oblasti komunikace člověka se strojem",
+    "c": true
+   },
+   {
+    "t": "podílel se na rozvoji hypertextu a internetu",
+    "c": true
+   }
+  ],
+  "src": [
+   "2025/26 nové",
+   "2025/26"
+  ],
+  "id": 75
+ },
+ {
+  "q": "Tabulky kaskádových stylů (Cascading Style Sheets) slouží",
+  "opts": [
+   {
+    "t": "k tvorbě dynamických stránek v jazyce DHTML",
+    "c": false
+   },
+   {
+    "t": "k popisu funkcí jednotlivých elemetů napsaných ve značkovacích jazycích HTML, XHTML nebo XML",
+    "c": false
+   },
+   {
+    "t": "k popisu způsobu zobrazení stránek napsaných ve značkovacích jazycích HTML, XHTML nebo XML",
+    "c": true
+   },
+   {
+    "t": "nástroj pro tvorbu tabulek v HTML",
+    "c": false
+   }
+  ],
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 76
+ },
+ {
+  "q": "Informační architektura (návrh), je ...",
+  "opts": [
+   {
+    "t": "definuje organizaci informací v aplikaci",
+    "c": true
+   },
+   {
+    "t": "určuje obtížnost navigace uživatele v aplikaci",
+    "c": true
+   },
+   {
+    "t": "redukce informací do skupin a provázání mezi sebou",
+    "c": true
+   },
+   {
+    "t": "navádění uživatele k hledaným informací, aniž by musel vše prohledávat",
+    "c": true
+   }
+  ],
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 77
+ },
+ {
+  "q": "Seznam UITableView načítá buňky z objektu referencovaného jako:",
+  "opts": [
+   {
+    "t": "dataSource",
+    "c": true
+   },
+   {
+    "t": "delegate",
+    "c": false
+   },
+   {
+    "t": "protocol",
+    "c": false
+   }
+  ],
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 78
+ },
+ {
+  "q": "Grafické prvky v Qt jsou uloženy:",
+  "opts": [
+   {
+    "t": "v lineárním seznamu.",
+    "c": false
+   },
+   {
+    "t": "v kruhovém buﬀeru. O uvolnění paměti se stará garbage collector.",
+    "c": false
+   },
+   {
+    "t": "ve stromové struktuře, odstranění kořenového prvku zajistí dealokaci vnořených prvků.",
+    "c": true
+   },
+   {
+    "t": "ve stromové struktuře, odstranění kořenového prvku nezajistí dealokaci vnořených prvků.",
+    "c": false
+   }
+  ],
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 79
+ },
+ {
+  "q": "Jaká tvrzení platí v otázce počtu účastníků při testování použitelnosti pozorováním?",
+  "opts": [
+   {
+    "t": "Více jak 6 účastníků, jinak jsou výsledky zcela nepoužitelné.",
+    "c": false
+   },
+   {
+    "t": "4-6 účastníků již dokáže odhalit 80% problémů.",
+    "c": true
+   },
+   {
+    "t": "Vždy pouze 1 účastník, více není potřeba.",
+    "c": false
+   },
+   {
+    "t": "I 1 účastník odhalí vážné nedostatky, ale není to dostatečné.",
+    "c": true
+   },
+   {
+    "t": "K preciznímu zmapování použitelnosti je potřeba 15 a více účastníků.",
+    "c": true
+   }
+  ],
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 80
+ },
+ {
+  "q": "Zprávy ve Windows jsou:",
+  "opts": [
+   {
+    "t": "prostředkem komunikace jen mezi okny navzájem",
+    "c": false
+   },
+   {
+    "t": "prostředkem komunikace jen mezi programy navzájem",
+    "c": false
+   },
+   {
+    "t": "prostředkem komunikace mezi systémem, programy a okny",
+    "c": true
+   },
+   {
+    "t": "bezpečným prostředkem komunikace se schránkou (clipboardem)",
+    "c": false
+   }
+  ],
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 81
+ },
+ {
+  "q": "Zkratka WIMP v návrhu uživatelských rozhraní označuje:",
+  "opts": [
+   {
+    "t": "klasické paradigma grafických uživatelských rozhraní (Window, Icon, Menu, Pointer).",
+    "c": true
+   },
+   {
+    "t": "nově nastupující přístup k grafickým uživatelským rozhraním, pocházející z dotykových displejů (Wearable, Identifiable, Memorable, Progressive)",
+    "c": false
+   },
+   {
+    "t": "aktuální přístup k grafickým uživatelským rozhraním vzniklý díky GPU a velkým displejům (Wide screen, Indexed lists, Multitude of elements, Parallelism)",
+    "c": false
+   },
+   {
+    "t": "přístup k tvorbě grafických uživatelských rozhraní na mobilech (Wearable, Idiosyncratic, Meaningful, Personizable)",
+    "c": false
+   }
+  ],
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 82
+ },
+ {
+  "q": "Jaká tvrzení o PBL jsou platná?",
+  "opts": [
+   {
+    "t": "reprezentují postup a úspěchy na cestě k mistrovství",
+    "c": true
+   },
+   {
+    "t": "jsou sami o sobě smyslem hraní hry",
+    "c": false
+   },
+   {
+    "t": "snadné získávání PBL demotivuje hráče",
+    "c": true
+   },
+   {
+    "t": "PBL jsou podstatou gamifikace",
+    "c": false
+   }
+  ],
+  "src": [
+   "merge (tejd)"
+  ],
+  "note": "Za nesprávné odpovědi: PBL jsou podstatou gamifikace (-50%)",
+  "id": 83
+ },
+ {
+  "q": "Jaké tvrzení NEPLATÍ o notaci JSON",
+  "opts": [
+   {
+    "t": "umožňuje optimalizaci přenosu binárních dat",
+    "c": true
+   },
+   {
+    "t": "reprezentace datových struktur a asociativních polí",
+    "c": false
+   },
+   {
+    "t": "založen na jazyku JavaScript",
+    "c": false
+   },
+   {
+    "t": "jazykově nezávislý",
+    "c": false
+   }
+  ],
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 84
+ },
+ {
+  "q": "Ukazatel myši (tzv. pointer) má podobu/tvar:",
+  "opts": [
+   {
+    "t": "\"default\" pro okno (třídu oken), lze ale změnit za běhu aplikace",
+    "c": true
+   },
+   {
+    "t": "daný třídou okna a nelze jej po spuštění aplikace měnit",
+    "c": false
+   },
+   {
+    "t": "definovaný voláním funkce (v aplikaci) po každém překročení hranice okna souřadnicí myši",
+    "c": false
+   },
+   {
+    "t": "vykreslovaný v reakci aplikace (resp. jejího okna) na zprávu WM_PAINT",
+    "c": false
+   }
+  ],
+  "src": [
+   "merge (tejd)",
+   "2013-16"
+  ],
+  "id": 85
+ },
+ {
+  "q": "Technologie AJAX se využívá především na",
+  "opts": [
+   {
+    "t": "synchronní komunikaci klienta se serverem",
+    "c": false
+   },
+   {
+    "t": "asynchronní práci s lokálními daty",
+    "c": false
+   },
+   {
+    "t": "neblokující změnu vizuálních atributů DOM elementů",
+    "c": false
+   },
+   {
+    "t": "neblokující komunikaci klienta se serverem",
+    "c": true
+   }
+  ],
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 86
+ },
+ {
+  "q": "JavaScript je",
+  "opts": [
+   {
+    "t": "založený na jazyku Java, který prohlížeč zpracuje pomocí Java Virtual Machine",
+    "c": false
+   },
+   {
+    "t": "interpretovaný jazyk užívaný především pro definování grafického vzhledu",
+    "c": false
+   },
+   {
+    "t": "interaktivních prvků v HTML",
+    "c": false
+   },
+   {
+    "t": "interpretovaný jazyk užívaný především pro ovládání interaktivních prvků spouštěný klientem",
+    "c": true
+   },
+   {
+    "t": "interpretovaný jazyk užívaný především pro ovládání interaktivních prvků spouštěný serverem",
+    "c": false
+   }
+  ],
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 87
+ },
+ {
+  "q": "Resource soubor (.rc) ve Windows obvykle NEOBSAHUJE:",
+  "opts": [
+   {
+    "t": "ikony",
+    "c": false
+   },
+   {
+    "t": "kurzory",
+    "c": false
+   },
+   {
+    "t": "texty",
+    "c": false
+   },
+   {
+    "t": "zdrojový kód programu",
+    "c": true
+   }
+  ],
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 88
+ },
+ {
+  "q": "Přímá manipulace s objekty u GUI definuje:",
+  "opts": [
+   {
+    "t": "vratnost jednotlivých akcí",
+    "c": true
+   },
+   {
+    "t": "okamžitou odezvu na akci uživatele",
+    "c": true
+   },
+   {
+    "t": "rozložení prvků GUI",
+    "c": false
+   },
+   {
+    "t": "grafický styl dobré použitelnost GUI",
+    "c": false
+   }
+  ],
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 89
+ },
+ {
+  "q": "Při prototypování GUI je validace a verifikace vhodná pro zjištění:",
+  "opts": [
+   {
+    "t": "nutné doby k dokončení úkolu",
+    "c": true
+   },
+   {
+    "t": "poměru úspěšných a neúspěšných pokusů",
+    "c": true
+   },
+   {
+    "t": "čas strávený řešením chyb",
+    "c": true
+   },
+   {
+    "t": "funkčních chyb produktu",
+    "c": false
+   },
+   {
+    "t": "finanční náročnosti vývoje produktu",
+    "c": false
+   }
+  ],
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 90
+ },
+ {
+  "q": "Co patří mezi klíčové kroky v procesu gamifikace?",
+  "opts": [
+   {
+    "t": "definice úspěchu a metriky jeho dosažení",
+    "c": true
+   },
+   {
+    "t": "definice cílové skupiny",
+    "c": true
+   },
+   {
+    "t": "definice cílů uživatelů",
+    "c": true
+   },
+   {
+    "t": "definice prostředí, pravidel a ekonomiky prostředí",
+    "c": true
+   },
+   {
+    "t": "testování procesů, revize a opakování",
+    "c": true
+   }
+  ],
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 91
+ },
+ {
+  "q": "Jaká tvrzení principiálně platí o moderních webových aplikacích?",
+  "opts": [
+   {
+    "t": "server poskytuje pouze API vracející data",
+    "c": true
+   },
+   {
+    "t": "klient je samostatná aplikace komunikující plně přes asynchronní požadavky",
+    "c": true
+   },
+   {
+    "t": "klient je samostatná aplikace komunikující plně přes synchronní požadavky",
+    "c": false
+   },
+   {
+    "t": "může existovat více typů klientů, server neřeší UI (decoupling)",
+    "c": true
+   },
+   {
+    "t": "server poskytuje API vracející fragmenty UI",
+    "c": false
+   }
+  ],
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 92
+ },
+ {
+  "q": "Označte správná tvrzení o FLOW:",
+  "opts": [
+   {
+    "t": "definuje, kdy je uživatel plně vtažen do činnosti",
+    "c": true
+   },
+   {
+    "t": "úkol musí pro uživatele výzvou, ale současně splnitelný",
+    "c": true
+   },
+   {
+    "t": "definuje pojem \"komfortní zóna\"",
+    "c": true
+   },
+   {
+    "t": "definuje cestu hráče pro průchod procesem",
+    "c": false
+   },
+   {
+    "t": "je to zkratka definující principy gamifikace: Folow Level Options Will",
+    "c": false
+   }
+  ],
+  "src": [
+   "merge (tejd)"
+  ],
+  "note": "Za nesprávné odpovědi: definuje cestu hráče pro průchod procesem (-50%)",
+  "id": 93
+ },
+ {
+  "q": "WPF (Windows Presentation Foundation) je:",
+  "opts": [
+   {
+    "t": "framework na tvorbu desktopových aplikací",
+    "c": true
+   },
+   {
+    "t": "framework na tvorbu aplikací pro chytré hodinky",
+    "c": false
+   },
+   {
+    "t": "knihovna na přenos kódu z jedné knihovny do druhé",
+    "c": false
+   },
+   {
+    "t": "knihovna pro sí»ovou komunikaci",
+    "c": false
+   }
+  ],
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 94
+ },
+ {
+  "q": "Při překladu programu v Qt se používají:",
+  "opts": [
+   {
+    "t": "pouze standardní překladač (gcc, visual studio).",
+    "c": false
+   },
+   {
+    "t": "v Qt se nic nepřekládá, knihovny jsou založeny pouze na interpretovaném jazyku QML.",
+    "c": false
+   },
+   {
+    "t": "pouze samostatný překladač, který je součástí knihovny.",
+    "c": false
+   },
+   {
+    "t": "standardní překladač (gcc, visual studio nebo llvm clang), moc (Meta Object Compiler), uic a QML se nepřekládá.",
+    "c": true
+   }
+  ],
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 95
+ },
+ {
+  "q": "Media Queries v jazyce CSS3 využíváme pro",
+  "opts": [
+   {
+    "t": "Aplikaci stylů pouze podle typu (obrazovka, tiskárna, atd.) zařízení.",
+    "c": false
+   },
+   {
+    "t": "Aplikaci stylů podle typu (obrazovka, tiskárna, atd.) a vlastností (rozlišení, dpi, atd.) zařízení.",
+    "c": true
+   },
+   {
+    "t": "Asynchronní připojování dalších souborů se styly za běhu.",
+    "c": false
+   },
+   {
+    "t": "Zjištění typu zařízení na serveru, který podle této informace zasílá různé CSS styly různým zařízením.",
+    "c": false
+   }
+  ],
+  "src": [
+   "merge (tejd)"
+  ],
+  "note": "Za nesprávné odpovědi: Asynchronní připojování dalších souborů se styly za běhu. (-33%)",
+  "id": 96
+ },
+ {
+  "q": "U režimu oken SDI (Single-Document Interface) NEPLATÍ, že:",
+  "opts": [
+   {
+    "t": "lze pracovat s více objekty současně",
+    "c": false
+   },
+   {
+    "t": "v liště se objeví několik instancí aplikace",
+    "c": true
+   },
+   {
+    "t": "každé okno má své menu",
+    "c": true
+   },
+   {
+    "t": "objekt má jednoznačný vztah s oknem",
+    "c": true
+   }
+  ],
+  "src": [
+   "merge (tejd)",
+   "2013-16"
+  ],
+  "note": "Tato otazka bola chybne zadana do testu, spravna odpoved je len a)",
+  "id": 97
+ },
+ {
+  "q": "Pro návrh zaměřený na uživatele (user-centered design) platí:",
+  "opts": [
+   {
+    "t": "je zaměřen na efektivní využívání produktu uživatelem",
+    "c": true
+   },
+   {
+    "t": "je zaměřen na maximální využití všech funkcí produktu uživatelem",
+    "c": false
+   },
+   {
+    "t": "je zaměřen na intuitivní využívání produktu uživatelem",
+    "c": true
+   },
+   {
+    "t": "je zaměřen na grafický vzhled produktu",
+    "c": false
+   }
+  ],
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 98
+ },
+ {
+  "q": "Která z následujících situací není vhodná pro použití technologie AJAX?",
+  "opts": [
+   {
+    "t": "Automatické periodické obnovování venkovní teploty zobrazené na webové stránce. Bude tak vždy zobrazena aktuální teplota.",
+    "c": false
+   },
+   {
+    "t": "Zobrazení menu webového portálu, které je na každé stránce stejné. Abychom jej tedy nemuseli na každé měnit zvlášť, uložíme jej na server a po načtení stránky zobrazíme AJAXem.",
+    "c": true
+   },
+   {
+    "t": "Našeptávač u vyhledávání, kdy jsou uživateli průběžně navrhovány možnosti, jak píše.",
+    "c": false
+   },
+   {
+    "t": "Průběžné ukládání (na pozadí) rozepsané zprávy v online e-mailovém klientovi.",
+    "c": false
+   }
+  ],
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 99
+ },
+ {
+  "q": "Zkratka WIMP v návrhu uživatelských rozhraní označuje:",
+  "opts": [
+   {
+    "t": "klasické paradigma grafických uživatelských rozhraní (Window, Icon, Menu, Pointer).",
+    "c": true
+   },
+   {
+    "t": "nově nastupující přístup k grafickým uživatelským rozhraním, pocházející z dotykových displejů (Wearable, Identifiable, Memorable, Progressive)",
+    "c": false
+   },
+   {
+    "t": "aktuální přístup k grafickým uživatelským rozhraním vzniklý díky GPU a velkým",
+    "c": false
+   },
+   {
+    "t": "displejům (Wide screen, Indexed lists, Multitude of elements, Parallelism)",
+    "c": false
+   },
+   {
+    "t": "přístup k tvorbě grafických uživatelských rozhraní na mobilech (Wearable, Idiosyncratic, Meaningful, Personizable)",
+    "c": false
+   }
+  ],
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 100
+ },
+ {
+  "q": "Jaké jsou vlastnosti GTK platformy (jaká tvrzení platí)?",
+  "opts": [
+   {
+    "t": "v jazyku C a využití GObjektu",
+    "c": true
+   },
+   {
+    "t": "pouze pro Linux",
+    "c": false
+   },
+   {
+    "t": "řízené místem v programu",
+    "c": false
+   },
+   {
+    "t": "řízené událostmi",
+    "c": true
+   }
+  ],
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 101
+ },
+ {
+  "q": "Jaké vlastnosti má materiál v pojetí Material Design?",
+  "opts": [
+   {
+    "t": "Je plochý, má tloušťku 1dp, nejde ohýbat, může měnit svůj tvar v rovině, může se pohybovat vertikálně.",
+    "c": true
+   },
+   {
+    "t": "Je plochý, nekonečně tenký, zachovává svůj tvar až na měřítko, může se pohybovat vertikálně.",
+    "c": false
+   },
+   {
+    "t": "Je plochý nebo prohnutý, má nezápornou tloušťku, může měnit svůj tvar a tloušťku,",
+    "c": false
+   },
+   {
+    "t": "může se pohybovat vertikálně.",
+    "c": false
+   },
+   {
+    "t": "Je plochý, má konstantní tloušťku, ohýbat/přehýbat se může pouze pokud je nejvyšším materiálem na obrazovce, vertikální pozice je daná pořadím (order) materiálů.",
+    "c": false
+   }
+  ],
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 102
+ },
+ {
+  "q": "QML je:",
+  "opts": [
+   {
+    "t": "knihovna pro strojové učení Qt Machine Learning.",
+    "c": false
+   },
+   {
+    "t": "část Qt pro vykreslování HTML stránek.",
+    "c": false
+   },
+   {
+    "t": "přizpůsobení Qt pro funkcionální programovací jazyk ML (podobně jako PyQT pro Python).",
+    "c": false
+   },
+   {
+    "t": "deklarativní programovací jazyk pro rychlé prototypování uživatelských rozhraní.",
+    "c": true
+   }
+  ],
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 103
+ },
+ {
+  "q": "Do pravidel dobrého návrhu uživatelského rozhraní patří:",
+  "opts": [
+   {
+    "t": "transparentní provádění akcí, kdy akce nelze přerušit či vrátit zpět",
+    "c": false
+   },
+   {
+    "t": "rozhraní respektuje široké spektrum skupin uživatelů",
+    "c": true
+   },
+   {
+    "t": "uživatel si musí rozhraní dobře pamatovat",
+    "c": false
+   },
+   {
+    "t": "předvídatelnost rozhraní",
+    "c": true
+   }
+  ],
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 104
+ },
+ {
+  "q": "Jaký je správný postup pro nastavení kreslení perem určité barvy ve WinAPI:",
+  "opts": [
+   {
+    "t": "voláním funkce SetPenColor() se nastaví parametry aktuálního pera",
+    "c": false
+   },
+   {
+    "t": "v konstruktoru pera při vytvoření se nastaví parametry aktuálního pera",
+    "c": false
+   },
+   {
+    "t": "vytvořením pera pomocí CreatePen() a jeho nastavením pomocí funkce SelectObject()",
+    "c": true
+   },
+   {
+    "t": "neni nutné vytvářet pero, barvu je možné nastavit přimo pomocí parametrů kreslící funkce",
+    "c": false
+   }
+  ],
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 105
+ },
+ {
+  "q": "Mezi výhody HTML 5 nepatří",
+  "opts": [
+   {
+    "t": "Nativní podpora přehrávání videa",
+    "c": false
+   },
+   {
+    "t": "Element Canvas pro kreslení přímo do stránky",
+    "c": false
+   },
+   {
+    "t": "Podpora API pro obousměrnou asynchronní komunikaci (např.",
+    "c": false
+   },
+   {
+    "t": "WebSockets)",
+    "c": false
+   },
+   {
+    "t": "Nahrazení CSS stylovacími elementy",
+    "c": true
+   }
+  ],
+  "src": [
+   "merge (tejd)"
+  ],
+  "note": "Za nesprávné odpovědi: Element Canvas pro kreslení přímo do stránky (-33%)",
+  "id": 106
+ },
+ {
+  "q": "Ukazatel myši (tzv. pointer) má podobu/tvar:",
+  "opts": [
+   {
+    "t": "\"default\" pro okno (třídu oken), lze ale změnit za běhu aplikace",
+    "c": true
+   },
+   {
+    "t": "daný třídou okna a nelze jej po spuštění aplikace měnit",
+    "c": false
+   },
+   {
+    "t": "definovaný voláním funkce (v aplikaci) po každém překročení hranice okna souřadnicí myši",
+    "c": false
+   },
+   {
+    "t": "vykreslovaný v reakci aplikace (resp. jejího okna) na zprávu",
+    "c": false
+   },
+   {
+    "t": "WM_PAINT",
+    "c": false
+   }
+  ],
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 107
+ },
+ {
+  "q": "Jaký je správný postup pro odstranění použitého pera pro vykreslovaní ve WinAPI:",
+  "opts": [
+   {
+    "t": "WinAPI si uvolňuje již nepoužívaná pera samostatně pomocí",
+    "c": false
+   },
+   {
+    "t": "destruktorů",
+    "c": false
+   },
+   {
+    "t": "uvolněním pomocí operátoru delete",
+    "c": false
+   },
+   {
+    "t": "obnovit původní pero pomocí SelectObject() a smazat pero",
+    "c": true
+   },
+   {
+    "t": "pomocí DeleteObject()",
+    "c": true
+   },
+   {
+    "t": "WinApi nevyužívá systém per, barvu je možné nastavit přimo pomocí parametrů kreslící funkce",
+    "c": false
+   }
+  ],
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 108
+ },
+ {
+  "q": "Souřadnice polohy ukazatele myši:",
+  "opts": [
+   {
+    "t": "jsou předávány aplikačnímu programu prostřednictvím zpráv zaslaným jeho oknům",
+    "c": true
+   },
+   {
+    "t": "jsou předávány aplikačnímu programu typicky přes sdílenou",
+    "c": false
+   },
+   {
+    "t": "paměť",
+    "c": false
+   },
+   {
+    "t": "jsou udávány v nastavitelné délkové míře (například mm)",
+    "c": false
+   },
+   {
+    "t": "jsou záporné pro všechna místa nacházející se mimo příslušné okno",
+    "c": false
+   }
+  ],
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 109
+ },
+ {
+  "q": "Jakými technikami zjišťujeme uživatelské názory?",
+  "opts": [
+   {
+    "t": "Pohovorem.",
+    "c": true
+   },
+   {
+    "t": "Dotazníkem.",
+    "c": true
+   },
+   {
+    "t": "Přímým pozorováním.",
+    "c": false
+   },
+   {
+    "t": "Nepřímým pozorováním.",
+    "c": false
+   }
+  ],
+  "src": [
+   "merge (tejd)"
+  ],
+  "note": "Za nesprávné odpovědi: Přímým pozorováním. (-50%)",
+  "id": 110
+ },
+ {
+  "q": "Wireframes v návrhu (mobilních) uživatelských rozhraní jsou:",
+  "opts": [
+   {
+    "t": "Typicky rukou na papír kreslené prvotní návrhy rozložení obrazovek a dalších prvků UI.",
+    "c": true
+   },
+   {
+    "t": "Struktury pomocných tříd a objektů umožňující vzájemnou komunikaci a persistenci hlavních konstrukcí programu realizujícího uživatelské rozhraní.",
+    "c": false
+   },
+   {
+    "t": "Přístup oddělující vzhled uživatelského rozhraní (grafický design, rozložení prvků, reakce na změny rozlišení a orientace displeje, atp.) od programu obsluhujícího události.",
+    "c": false
+   },
+   {
+    "t": "Obvyklé prvky uživatelského rozhraní doporučené výrobcem",
+    "c": false
+   },
+   {
+    "t": "platformy, obdoba návrhových vzorů v programování.",
+    "c": false
+   }
+  ],
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 111
+ },
+ {
+  "q": "Jak se projeví nastavení barvy štětce při kreslení čáry pomocí funkce LineTo() ve WinAPI:",
+  "opts": [
+   {
+    "t": "vykreslená čára bude mít barvu nastaveného štětce",
+    "c": false
+   },
+   {
+    "t": "pokud se opakovaným voláním funkce LineTo() nakreslí uzavřený objekt, bude vyplněn barvou štětce",
+    "c": false
+   },
+   {
+    "t": "nebude mít žádný efekt",
+    "c": true
+   },
+   {
+    "t": "pokud bude čára širší než dva pixely, bude barva štětce použita na její vnitřní",
+    "c": false
+   },
+   {
+    "t": "část",
+    "c": false
+   }
+  ],
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 112
+ },
+ {
+  "q": "U návrhového vzoru MVC:",
+  "opts": [
+   {
+    "t": "je oddělený popis dat od popisu jejich zobrazení a manipulace s nimi",
+    "c": true
+   },
+   {
+    "t": "je určena k převodu datové struktury na string, aby jí bylo možné zobrazit v komponentách typu textové pole nebo tabulka",
+    "c": false
+   },
+   {
+    "t": "se data neobalují do složitejších datových struktur, tak aby je bylo možné vykreslit přímo",
+    "c": false
+   },
+   {
+    "t": "jednotlivé modely vždy obsahují souřadnice bodů X,Y pro přímé zobrazení",
+    "c": false
+   }
+  ],
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 113
+ },
+ {
+  "q": "JavaScript je",
+  "opts": [
+   {
+    "t": "založený na jazyku Java, který prohlížeč zpracuje pomocí Java Virtual Machine",
+    "c": false
+   },
+   {
+    "t": "interpretovaný jazyk užívaný především pro definování grafického vzhledu interaktivních prvků v HTML",
+    "c": false
+   },
+   {
+    "t": "interpretovaný jazyk užívaný především pro ovládání interaktivních prvků spouštěný klientem",
+    "c": true
+   },
+   {
+    "t": "interpretovaný jazyk užívaný především pro ovládání interaktivních prvků spouštěný serverem",
+    "c": false
+   }
+  ],
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 114
+ },
+ {
+  "q": "Jaká tvrzení principiálně platí o moderních webových aplikacích?",
+  "opts": [
+   {
+    "t": "klient je samostatná aplikace komunikující plně přes synchronní požadavky",
+    "c": true
+   },
+   {
+    "t": "klient je samostatná aplikace komunikující plně přes asynchronní požadavky",
+    "c": true
+   },
+   {
+    "t": "server poskytuje pouze API vracející data",
+    "c": true
+   },
+   {
+    "t": "může existovat více typů klientů, server neřeší UI",
+    "c": true
+   }
+  ],
+  "src": [
+   "2025/26"
+  ],
+  "id": 115
+ },
+ {
+  "q": "Jmenujte architektury pro tvorbu uživatelského rozhraní aplikace v iOS:",
+  "opts": [
+   {
+    "t": "Storyboard",
+    "c": true
+   },
+   {
+    "t": "SwiftUI",
+    "c": true
+   },
+   {
+    "t": "Foundation",
+    "c": false
+   }
+  ],
+  "src": [
+   "2025/26"
+  ],
+  "id": 116
+ },
+ {
+  "q": "Jak lze testovat iOS aplikaci? Vyberte správné odpovědi.",
+  "opts": [
+   {
+    "t": "V simulátoru na počítači Mac.",
+    "c": true
+   },
+   {
+    "t": "V online webovém simulačním nástroji.",
+    "c": false
+   },
+   {
+    "t": "Na reálném mobilním zařízení.",
+    "c": true
+   },
+   {
+    "t": "V simulátoru na počítači s OS Windows nebo Linux.",
+    "c": false
+   }
+  ],
+  "src": [
+   "2025/26"
+  ],
+  "id": 117
+ },
+ {
+  "q": "Které následující komponenty mají charakter View Controlleru:",
+  "opts": [
+   {
+    "t": "UINavigationController",
+    "c": true
+   },
+   {
+    "t": "UITabBarController",
+    "c": true
+   },
+   {
+    "t": "UIKit",
+    "c": false
+   },
+   {
+    "t": "UITableView",
+    "c": false
+   }
+  ],
+  "src": [
+   "2025/26"
+  ],
+  "id": 118
+ },
+ {
+  "q": "Post-WIMP označuje:",
+  "opts": [
+   {
+    "t": "Moderní UI, které je založené na plochých elementech (Flat Design)",
+    "c": false
+   },
+   {
+    "t": "Moderní UI, které podporuje paralelní běh více procesů s aktivní prací s UI",
+    "c": false
+   },
+   {
+    "t": "Moderní UI, které se nedrží paradigmatu Window/Icon/Menu/Pointer",
+    "c": true
+   },
+   {
+    "t": "Moderní UI, které se nedrží paradigmatu Wireframe/Items/Margins/Paragraphs",
+    "c": false
+   }
+  ],
+  "src": [
+   "2025/26"
+  ],
+  "id": 119
+ },
+ {
+  "q": "Jaké jsou případy užití aplikace pro předpověď počasí?",
+  "opts": [
+   {
+    "t": "Přihlásit se / odhlásit se / registrovat se.",
+    "c": false
+   },
+   {
+    "t": "Pro který den má být předpověď zobrazena?",
+    "c": false
+   },
+   {
+    "t": "Pro kterou lokalitu má být předpověď zobrazena?",
+    "c": false
+   },
+   {
+    "t": "Jak se obléknout v horizontu jednoho dne?",
+    "c": true
+   },
+   {
+    "t": "Jak naplánovat svoje aktivity v závislosti na počasí?",
+    "c": true
+   }
+  ],
+  "src": [
+   "2025/26"
+  ],
+  "id": 120
+ },
+ {
+  "q": "DOM (Document Object Model) nám umožňuje",
+  "opts": [
+   {
+    "t": "Je možné pouze číst strukturu dokumentu, nikoliv ji měnit.",
+    "c": false
+   },
+   {
+    "t": "Strukturu dokumentu lze číst i měnit, lze jej použít pouze v Javascriptu.",
+    "c": false
+   },
+   {
+    "t": "Strukturu dokumentu lze číst i měnit, ale pouze v dokumentech typu HTML.",
+    "c": false
+   },
+   {
+    "t": "Strukturu dokumentu lze číst i měnit, je nezávislý na programovacím jazyce.",
+    "c": true
+   }
+  ],
+  "src": [
+   "2025/26"
+  ],
+  "id": 121
+ },
+ {
+  "q": "Co znamená, když je okno \"modální\":",
+  "opts": [
+   {
+    "t": "změní reakce aplikace na uživatelské vstupy",
+    "c": true
+   },
+   {
+    "t": "standardizované okno používané v přehrávačích (vzniklo na základě ovládání video- rekordérů)",
+    "c": false
+   },
+   {
+    "t": "pracuje s více modalitami (přijímá pokyny z klávesnice, gesta, hlasové příkazy)",
+    "c": false
+   },
+   {
+    "t": "používá k interakci prvky různého typu (video, zvuk, text, obrázek)",
+    "c": false
+   }
+  ],
+  "src": [
+   "2025/26"
+  ],
+  "id": 122
+ },
+ {
+  "q": "Ukazatel myši (tzv. pointer) má podobu/tvar:",
+  "opts": [
+   {
+    "t": "definovaný voláním funkce (v aplikaci) po každém překročení hranice okna souřadnicí myši.",
+    "c": false
+   },
+   {
+    "t": "je pro okno (třídu oken) přednastaven, ale lze jej změnit za běhu aplikace.",
+    "c": true
+   },
+   {
+    "t": "daný třídou okna a nelze jej po spuštění aplikace měnit.",
+    "c": false
+   },
+   {
+    "t": "vykreslovaný v reakci aplikace (resp. jejího okna) na zprávu WM_PAINT.",
+    "c": false
+   }
+  ],
+  "src": [
+   "2025/26"
+  ],
+  "id": 123
+ },
+ {
+  "q": "Co je/jsou vývojové prostředí od firmy Apple pro tvorbu aplikací pro iOS:",
+  "opts": [
+   {
+    "t": "VisualStudio",
+    "c": false
+   },
+   {
+    "t": "XCode",
+    "c": true
+   },
+   {
+    "t": "SwiftUI",
+    "c": false
+   }
+  ],
+  "src": [
+   "2025/26"
+  ],
+  "id": 124
+ },
+ {
+  "q": "JSON je nebo jsou",
+  "opts": [
+   {
+    "t": "přenositelný spustitelný kód nezávislý na platformě, který je určen pro spuštění ve virtuálním stroji",
+    "c": false
+   },
+   {
+    "t": "knihovna zajištující kompatibilitu JavaScriptu v různých prohlížečích",
+    "c": false
+   },
+   {
+    "t": "komponenty uživatelského rozhraní (tlačítka, seznamy) v jazyce JavaScript",
+    "c": false
+   },
+   {
+    "t": "textový formát pro ukládání a přenos dat",
+    "c": true
+   }
+  ],
+  "src": [
+   "2025/26"
+  ],
+  "id": 125
+ },
+ {
+  "q": "Zprávy ve Windows jsou:",
+  "opts": [
+   {
+    "t": "prostředkem komunikace mezi programy navzájem",
+    "c": false
+   },
+   {
+    "t": "prostředkem komunikace mezi systémem, programy a okny",
+    "c": true
+   },
+   {
+    "t": "podkladem pro odeslání elektonické pošty",
+    "c": false
+   },
+   {
+    "t": "bezpečným prostředkem komunikace se schánkou (clipboardem)",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 126
+ },
+ {
+  "q": "Dialogové boxy ve Windows mohou být:",
+  "opts": [
+   {
+    "t": "Modální, nemodální a “systémově modální”",
+    "c": true
+   },
+   {
+    "t": "jen modální, nemodální nelze implementovat",
+    "c": false
+   },
+   {
+    "t": "pouze nemodální, modální jsou ve Windows zakázány",
+    "c": false
+   },
+   {
+    "t": "modální, Linux umožňuje modální i nemodální",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 127
+ },
+ {
+  "q": "Dlouhotrvající výpočty aplikace NENÍ vhodné spouštět:",
+  "opts": [
+   {
+    "t": "ve zvláštním threadu aplikace",
+    "c": false
+   },
+   {
+    "t": "po krátkých úsecích v “idle smyčce nebo metodě”",
+    "c": false
+   },
+   {
+    "t": "z funkce pro obsluhu zprávy bez ošetření vstupu dalšich zpráv",
+    "c": true
+   },
+   {
+    "t": "bez předchozího vytvoření dostatečné rezervy času procesoru (procesorů)",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 128
+ },
+ {
+  "q": "Událostní řizené systémy:",
+  "opts": [
+   {
+    "t": "jsou snadno upravitelné pro zpracování dalši události.",
+    "c": true
+   },
+   {
+    "t": "pro příjem dalši události nelze upravit (musí se připravit zcela nový stavový diagram - automat)",
+    "c": false
+   },
+   {
+    "t": "je velmi obtižné upravit pro příjem další události",
+    "c": false
+   },
+   {
+    "t": "jsou podporovány pouze v Linuxu (UNIXu), ne ve Windows",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 129
+ },
+ {
+  "q": "Pokud program “potřebuje” změnit obsah okna ve Windows:",
+  "opts": [
+   {
+    "t": "musí je přímo překreslit pomocí GDI (grafických) funkcí",
+    "c": false
+   },
+   {
+    "t": "zavolá API funkci InvalidRect a tím požádá o překreslení",
+    "c": true
+   },
+   {
+    "t": "zajistí, aby okno překreslil překereslovací server",
+    "c": false
+   },
+   {
+    "t": "pošle zprávu (paket TCP/IP) do serveru Microsoft",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 130
+ },
+ {
+  "q": "Při stisku klávesy se ve Windows zašle zpráva:",
+  "opts": [
+   {
+    "t": "všem aplikacím",
+    "c": false
+   },
+   {
+    "t": "aplikacím, které se zaregistrovaly k odběru zpráv z klavesnice",
+    "c": false
+   },
+   {
+    "t": "oknu aplikace, které má “focus” (je na ně “zaostřené” a má zvýrazněný nadpis)",
+    "c": true
+   },
+   {
+    "t": "oknu, nad kterým se nacházi myší kursor",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 131
+ },
+ {
+  "q": "Při “double click” a následném uvolnění tlačítka na myší se ve Windows generuje:",
+  "opts": [
+   {
+    "t": "zpráva o “double click” a zpráva o uvolnění",
+    "c": false
+   },
+   {
+    "t": "zpráva o stisku a uvolnění, o “double click” a zpráva o uvolnění",
+    "c": true
+   },
+   {
+    "t": "jen zpráva o “double click”",
+    "c": false
+   },
+   {
+    "t": "výjímka, Windows se pak ukončí (WTF?)",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 132
+ },
+ {
+  "q": "Synchronizaci výpočetního threadu s threadem rozhraní ve Windows:",
+  "opts": [
+   {
+    "t": "není potřebné explicitně programovat, operační systém jí zajistí samočinně",
+    "c": false
+   },
+   {
+    "t": "je nutno řešit výhradně pomocí “semaforů”",
+    "c": false
+   },
+   {
+    "t": "lze zajistit například pomocí “eventů” a funkce (metody) Synchronizace",
+    "c": true
+   },
+   {
+    "t": "není v technických možnostech Windows vůbec vyřešit",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 133
+ },
+ {
+  "q": "Device context okna se:",
+  "opts": [
+   {
+    "t": "používá obecné pro přístup k zařízením Windows",
+    "c": false
+   },
+   {
+    "t": "typicky geometricky přesně kryje s oknem (okny) na displeji",
+    "c": true
+   },
+   {
+    "t": "nedá při připravě programu přesně detekovat",
+    "c": false
+   },
+   {
+    "t": "musí co nejdříve odemknout aby rozhraní rychle reagovalo",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 134
+ },
+ {
+  "q": "Prvky v GTK + komunikují pomocí:",
+  "opts": [
+   {
+    "t": "signálů, které nepřetřitě informují o změnách na spodní straně zobrazovacího systému",
+    "c": false
+   },
+   {
+    "t": "signálů a slotů a jejich propojení",
+    "c": false
+   },
+   {
+    "t": "signálů (reakce na změnu prvku) a událost (změny ve spodní straně zobrazovacího systému)",
+    "c": true
+   },
+   {
+    "t": "události, zasílaných jako reakce na změnu prvku",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 135
+ },
+ {
+  "q": "Při pohybu myší se ve Windows zprávy s polohou zasílají do",
+  "opts": [
+   {
+    "t": "centrálního systému pro zpracování zpráv",
+    "c": false
+   },
+   {
+    "t": "společnosti Microsoft",
+    "c": false
+   },
+   {
+    "t": "Oknu aplikace, nad nímž se právě pohybuje myší kurzor Skupina A",
+    "c": true
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 136
+ },
+ {
+  "q": "Formální popis procedury provedení experimentu se nepoužívá k",
+  "opts": [
+   {
+    "t": "podání stejných informací každému účastníku experimentů",
+    "c": false
+   },
+   {
+    "t": "opakování experimentů za stejných podmínek popisu použití produktu",
+    "c": true
+   },
+   {
+    "t": "snížení vlivu matoucích proměnných",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 137
+ },
+ {
+  "q": "Device context ve WinAPI obecně reprezentuje",
+  "opts": [
+   {
+    "t": "Okno systému Windows",
+    "c": false
+   },
+   {
+    "t": "Abstraktní objekt pro sjednocení vykreslování 2x",
+    "c": true
+   },
+   {
+    "t": "Informace o stavu periferních zařízení",
+    "c": false
+   },
+   {
+    "t": "Frontu zpráv systému Windows",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 138
+ },
+ {
+  "q": "Souřadnice polohy ukazatele myši",
+  "opts": [
+   {
+    "t": "jsou předávány aplikačnímu programu prostřednictvím zpráv zaslaným jeho oknům",
+    "c": true
+   },
+   {
+    "t": "jsou předávány aplikačnímu programu typicky přes sdílenou paměť",
+    "c": false
+   },
+   {
+    "t": "jsou udávány v nastavitelné délkové míře (například mm)",
+    "c": false
+   },
+   {
+    "t": "jsou záporné pro všechny místa nacházející se mimo příslušné okno",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 139
+ },
+ {
+  "q": "Jaký je správný postup pro nastavení kreslení perem určité barvy ve WinAPI",
+  "opts": [
+   {
+    "t": "voláním funkce SetPenColor() se nastaví parametry aktuálního pera",
+    "c": false
+   },
+   {
+    "t": "v konstruktoru pera při vytvoření se nastaví parametry aktuálního pera",
+    "c": false
+   },
+   {
+    "t": "vytvořením pera pomocí CreatePen() a jeho nastavení pomocí funkce SelectObject()",
+    "c": true
+   },
+   {
+    "t": "cení nutné vytvářet pero, barvu je možné nastavit přímo pomocí parametrů kreslící funkce",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 140
+ },
+ {
+  "q": "Grafické prvky v Qt jsou",
+  "opts": [
+   {
+    "t": "uloženy v lineárním seznamu",
+    "c": false
+   },
+   {
+    "t": "jsou uloženy ve struktuře zvolené programátorem. Je potřeba ji explicitně definovat",
+    "c": false
+   },
+   {
+    "t": "jsou ve stromové struktuře, odstranění kořenového prvku zajistí dealokaci vnořených prvků",
+    "c": true
+   },
+   {
+    "t": "jsou ve stromové struktuře, odstranění kořenového prvku nezajistí dealokaci vnořených prvků",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 141
+ },
+ {
+  "q": "Qt Resources umožňuje",
+  "opts": [
+   {
+    "t": "získat dokumentaci k jednotlivým prvkům GUI v knihovně Qt",
+    "c": false
+   },
+   {
+    "t": "při překladu vložit do výsledného programu (například exe soubor) datové soubory (obrázky, qml, lokalizace, atd.)",
+    "c": true
+   },
+   {
+    "t": "přistupovat ke všem prvkům GUI v knihovně Qt jednotným způsobem (pomocí ukazatele na objekt třídy Q Variant)",
+    "c": false
+   },
+   {
+    "t": "ladění výkonu aplikace (tzv. profiling)",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 142
+ },
+ {
+  "q": "Na zvolený prvek uživatelského rozhraní (tzv. Widget) je použito rozložení (anlg. Layout). Tímto nastavením se obvykle snažíme ovlivnit hlavně velikost a pozici prvků",
+  "opts": [
+   {
+    "t": "v jeho okolí (jeho sourozenců ve stromové hierarchii)",
+    "c": false
+   },
+   {
+    "t": "uvnitř daného prvku (dceřiných prvků ve stromové hierarchii)",
+    "c": true
+   },
+   {
+    "t": "vně v rámci daného okna(přímo nadřazených prvků ve stromové hierarchii)",
+    "c": false
+   },
+   {
+    "t": "vně včetně ostatních oken zobrazených na obrazovce",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 143
+ },
+ {
+  "q": "Pro změnu třídy objektu při návrhu uživatelského rozhraní se využívá",
+  "opts": [
+   {
+    "t": "connect",
+    "c": false
+   },
+   {
+    "t": "Q_WIDGET_TO_WIDGET_CAST()",
+    "c": false
+   },
+   {
+    "t": "new",
+    "c": false
+   },
+   {
+    "t": "promote to..",
+    "c": true
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 144
+ },
+ {
+  "q": "Čím je vykreslování WPF (Windows Presentation Foundantion) komponent (a kompozitních efektů ve Windows) akcelerováno",
+  "opts": [
+   {
+    "t": "OpenGL",
+    "c": false
+   },
+   {
+    "t": "Direct3D",
+    "c": true
+   },
+   {
+    "t": "diesel generátorem",
+    "c": false
+   },
+   {
+    "t": "XNA",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 145
+ },
+ {
+  "q": "K čemu slouží Data Template v WPF (Windows Presentation Foundantion)",
+  "opts": [
+   {
+    "t": "definice chování UI prvku",
+    "c": false
+   },
+   {
+    "t": "definice vzhledu celého UI prvku",
+    "c": false
+   },
+   {
+    "t": "definice chování obsahu UI prvku",
+    "c": false
+   },
+   {
+    "t": "definice vzhledu obsahu UI prvku",
+    "c": true
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 146
+ },
+ {
+  "q": "V jakém jazyce se definuje vzhled WPF (Windows Presentation Foundantion)",
+  "opts": [
+   {
+    "t": "XML",
+    "c": false
+   },
+   {
+    "t": "XAML",
+    "c": true
+   },
+   {
+    "t": "C#",
+    "c": false
+   },
+   {
+    "t": "Visual Basic",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 147
+ },
+ {
+  "q": "V WPF (Windows Presentation Foundantion) znamená nastavení šířky sloupce na hodnotu “n*”, kde n je kladné reálné číslo",
+  "opts": [
+   {
+    "t": "šířka sloupce se automaticky přizpůsobí obsahu",
+    "c": false
+   },
+   {
+    "t": "poměr šířek všech takto označených sloupců je stejný jako poměr hvězdiček",
+    "c": true
+   },
+   {
+    "t": "každá hvězdička je 1*96 palce, pokud se nevleze do gridu, je odstraněn",
+    "c": false
+   },
+   {
+    "t": "šířka sloupce je n-tý násobek předchozího sloupce",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 148
+ },
+ {
+  "q": "“Web 2.0” je označení vývoje webu související s",
+  "opts": [
+   {
+    "t": "historickou verzí HTML2.0 (dnes mluvíme o “Webu 5.0”)",
+    "c": false
+   },
+   {
+    "t": "vývojem směrem ke sdílení a společné tvorbě obsahu",
+    "c": true
+   },
+   {
+    "t": "návrhem nových standardů pro technologie DOM a jazyky JavaScript",
+    "c": false
+   },
+   {
+    "t": "využívání technologií jako jsou Flash, Silverlight, apod.",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 149
+ },
+ {
+  "q": "DOM (Document Object Model) nám umožňuje API",
+  "opts": [
+   {
+    "t": "Je možné pouze číst strukturu dokumentu, nikoliv jí měnit",
+    "c": false
+   },
+   {
+    "t": "Strukturu dokumentu lze číst i měnit, ale pouze v dokumentu typu HTML",
+    "c": false
+   },
+   {
+    "t": "Strukturu dokumentu lze číst i měnit, lze jej použít pouze v JavaScriptu",
+    "c": false
+   },
+   {
+    "t": "Strukturu dokumentu lze číst i měnit, je nezávislý na programovacím jazyce",
+    "c": true
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 150
+ },
+ {
+  "q": "Které tvrzení o metodách POST a GET je pravdivé",
+  "opts": [
+   {
+    "t": "Metoda GET slouží pouze pro stažení dat ze serveru a metoda POST slouží pouze pro zaslání dat na server",
+    "c": false
+   },
+   {
+    "t": "Metoda POST je bezpečná pro zasílání hesel, jelikož data uvnitř tělo žádosti jsou skrytá -",
+    "c": false
+   },
+   {
+    "t": "Metoda GET obsahuje méně metadat než POST a proto ji lze upřednostnit pro jednoduché dotazy na server",
+    "c": false
+   },
+   {
+    "t": "Metoda GET umožňuje zasílání parametrů požadavku v URL, kdežto metoda POST pouze v těle požadavku",
+    "c": true
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 151
+ },
+ {
+  "q": "Technologie AJAX umožňuje",
+  "opts": [
+   {
+    "t": "efektivní navigaci v rámci DOM (Document Object Model)",
+    "c": false
+   },
+   {
+    "t": "neblokující komunikaci klienta se serverem",
+    "c": true
+   },
+   {
+    "t": "asynchronní práci s lokálními daty",
+    "c": false
+   },
+   {
+    "t": "dynamickou vizuální změnu grafických elementů",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 152
+ },
+ {
+  "q": "Gtk (vyberte správné tvrzení)",
+  "opts": [
+   {
+    "t": "knihovna Gtk není napsaná ani v C ani c C++",
+    "c": false
+   },
+   {
+    "t": "knihovna Gtk je napsaná v jazyku C++, takže podporuje třídy",
+    "c": false
+   },
+   {
+    "t": "knihovna Gtk je napsaná v jazyku C, takže nepodporuje třídy",
+    "c": false
+   },
+   {
+    "t": "knihovna Gtk je napsaná v jazyku C a implementuje vlastní objektový model Skupina B",
+    "c": true
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 153
+ },
+ {
+  "q": "Komponenty jsou",
+  "opts": [
+   {
+    "t": "moderním prostředkem tvorby rozhraní uvedené až s .NET prostředím",
+    "c": false
+   },
+   {
+    "t": "jedinným prostředkem grafického výstupu ve Windows",
+    "c": false
+   },
+   {
+    "t": "moderním typem objektů, který je součástí C# a částečně Microsoft C++",
+    "c": false
+   },
+   {
+    "t": "prvek rozhraní s parametry nastavitelnými již při návrhu rozhraní",
+    "c": true
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 154
+ },
+ {
+  "q": "Nemodální dialogové okno",
+  "opts": [
+   {
+    "t": "Znemožní pracovat s libovolnou aplikací v systému, dokud není uzavřeno",
+    "c": false
+   },
+   {
+    "t": "Neumožňuje pokračovat v programu, dokud není uzavřeno",
+    "c": false
+   },
+   {
+    "t": "Umožňuje vrátit řízení nadřazené aplikaci i když není uzavřené 2x",
+    "c": true
+   },
+   {
+    "t": "Nemůže být nikdy zobrazeno, běží vždy na podadí",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 155
+ },
+ {
+  "q": "Stav kláves na klávesnici a myši lze ve Windows zjistit",
+  "opts": [
+   {
+    "t": "pouze ze zpráv přicházejících od myši a klávesnice POZOR: stav kláves a klávesnici (takže či bola stlačená alebo nie) volanie API funkcií zistí pozíciu kurzoru ale to nemá nič spoločné s otázkou (správne by malo byť A)",
+    "c": true
+   },
+   {
+    "t": "z parametrů zpráv od klávesnice a myši a/nebo voláním API funkcí",
+    "c": false
+   },
+   {
+    "t": "až po uplynutí “timeout” v řádu stovek milisekund od události",
+    "c": false
+   },
+   {
+    "t": "jen prostřednictvím API funkcí",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 156
+ },
+ {
+  "q": "Jaký je správný postup pro odstranění použitého pera pro vykreslování ve WinApi",
+  "opts": [
+   {
+    "t": "WinApi si uvolňuje již nepoužitá pera samostatně pomocí destruktorů",
+    "c": false
+   },
+   {
+    "t": "uvolněním pomocí operátoru delete",
+    "c": false
+   },
+   {
+    "t": "obnovit původní pero pomocí SelectObject() a smazat pero pomocí DeleteObject()",
+    "c": true
+   },
+   {
+    "t": "WinApi nevyužívá systém per, barvu je možné nastavit přímo pomocí parametrů kreslící funkce",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 157
+ },
+ {
+  "q": "Zprávy ve Windows",
+  "opts": [
+   {
+    "t": "zasílají z programu do periferních zařízení",
+    "c": false
+   },
+   {
+    "t": "ruší automaticky pokud je program “zaneprázdněn”",
+    "c": false
+   },
+   {
+    "t": "přednostně vyřizují programy před jinou činností",
+    "c": false
+   },
+   {
+    "t": "používají (mimo jiné) jako prostředek předávání údajů od klávesnice a myši",
+    "c": true
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 158
+ },
+ {
+  "q": "Textový kursor může být v daném okamžiku aktivníx",
+  "opts": [
+   {
+    "t": "typicky jen jeden",
+    "c": true
+   },
+   {
+    "t": "více, podle počtu běžících aplikací",
+    "c": false
+   },
+   {
+    "t": "více, podle počtu oken",
+    "c": false
+   },
+   {
+    "t": "více, podle počtu editovacích prvků v aktivním okně",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 159
+ },
+ {
+  "q": "Komunikace prvků v knihovně Qt je realizována pomocí",
+  "opts": [
+   {
+    "t": "signálů a slotů, kdy slot je metoda volaná jako reakce na zachycený signál",
+    "c": true
+   },
+   {
+    "t": "tzv. callbacků",
+    "c": false
+   },
+   {
+    "t": "událostí, zasílaných jako reakce na změnu prvku",
+    "c": false
+   },
+   {
+    "t": "slotů, kdy slot sleduje stavy prvků v systému a podle toho zasílá zprávy",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 160
+ },
+ {
+  "q": "QML je",
+  "opts": [
+   {
+    "t": "jazyk pro tvorbu uživatelských rozhraní",
+    "c": true
+   },
+   {
+    "t": "způsob uložení dalších binárních dat (ikony) při překladu programu",
+    "c": false
+   },
+   {
+    "t": "implemenrace hlavní smyčky programu, která umožňuje beh Qt na Windows",
+    "c": false
+   },
+   {
+    "t": "překladač Qt, který umožňuje fungování slotů a signálů",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 161
+ },
+ {
+  "q": "Widget je",
+  "opts": [
+   {
+    "t": "základní grafické primitivum v Qt",
+    "c": true
+   },
+   {
+    "t": "základní nevizuální třída v Qt",
+    "c": false
+   },
+   {
+    "t": "třída reprezentující data v návratovém vzoru MVC",
+    "c": false
+   },
+   {
+    "t": "nástroj využívaný při překladu Qt",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 162
+ },
+ {
+  "q": "Co je to resolution-independent pixel v WPF (Windows Presentation Foundantion)",
+  "opts": [
+   {
+    "t": "na obrazovce má vždy stejnou velikost (např. 1/96 palce)",
+    "c": true
+   },
+   {
+    "t": "na obrazovce má pokaždé jinou velikost, závisí na rozlišení",
+    "c": false
+   },
+   {
+    "t": "nezáleží mu na rozlišení, i s malým rozlišením se dá zahrát velké divadlo",
+    "c": false
+   },
+   {
+    "t": "jeho velikost je závislá na velikosti okna aplikace",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 163
+ },
+ {
+  "q": "K čemu slouží Control Template v WPF (Windows Presentation Foundantion)",
+  "opts": [
+   {
+    "t": "definice chování UI prvku",
+    "c": false
+   },
+   {
+    "t": "definice vzhledu celého UI prvku",
+    "c": true
+   },
+   {
+    "t": "definice chování obsahu UI prvku",
+    "c": false
+   },
+   {
+    "t": "definice vzhledu obsahu UI prvku",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 164
+ },
+ {
+  "q": "Který řádek obsahuje jen a pouze správné typy Data Bindingu WPF (Windows Presentation Foundantion)",
+  "opts": [
+   {
+    "t": "OneTime, OneWay, TwoWay",
+    "c": true
+   },
+   {
+    "t": "FirstTime, OneWay, ThreeWay",
+    "c": false
+   },
+   {
+    "t": "TwoWay, Disable, OneTime",
+    "c": false
+   },
+   {
+    "t": "OneTime, OnePath, TwoPath",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 165
+ },
+ {
+  "q": "Jakým způsobem nejde spustit kód (Javascript) z HTML dokumentu",
+  "opts": [
+   {
+    "t": "navázáním funkce na událost prohlížeče (například “onclick”)",
+    "c": false
+   },
+   {
+    "t": "nastavením atributu “onsubmit” značky “form”",
+    "c": false
+   },
+   {
+    "t": "funkcí “SetFunction”, jejímž parametrem je jméno funkce",
+    "c": true
+   },
+   {
+    "t": "nastavením atributu “href” značky “a”",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 166
+ },
+ {
+  "q": "Technologie AJAX je využívána především na",
+  "opts": [
+   {
+    "t": "synchronní komunikaci klienta se serverem",
+    "c": false
+   },
+   {
+    "t": "asynchronní práci s lokálními daty",
+    "c": false
+   },
+   {
+    "t": "neblokující změnu vizuálních atributů DOM elementů",
+    "c": false
+   },
+   {
+    "t": "neblokující komunikaci klienta se serverem",
+    "c": true
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 167
+ },
+ {
+  "q": "Jakým příkazem lze přesměrovat zobrazování na lokální X Server",
+  "opts": [
+   {
+    "t": "vnc merlin.fit.vutbr.cz",
+    "c": false
+   },
+   {
+    "t": "ssh -X merlin.fit.vutbr.cz",
+    "c": true
+   },
+   {
+    "t": "startx-remote merlin.fit.vutbr.cz",
+    "c": false
+   },
+   {
+    "t": "telnet -XServer merlin.fit.vutbr.cz Skupina C",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 168
+ },
+ {
+  "q": "Device context je",
+  "opts": [
+   {
+    "t": "abstrakce pro sjednocení služeb polohovacích zařízení (myší)",
+    "c": false
+   },
+   {
+    "t": "poradce Linuse Tordvaldse pro přípravu grafických rozhraní",
+    "c": false
+   },
+   {
+    "t": "API ke grafickým akcelerátorům",
+    "c": false
+   },
+   {
+    "t": "datová struktura využívaná ve Windows pro grafický výstup",
+    "c": true
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 169
+ },
+ {
+  "q": "Překreslování oken ve Windows se děje",
+  "opts": [
+   {
+    "t": "na základě přání pana Billa Gatese",
+    "c": false
+   },
+   {
+    "t": "vždy co nejrychleji jak je to možné (před ostatními thready)",
+    "c": false
+   },
+   {
+    "t": "obvykle na základě příjmu zprávy (WM_PAINT)",
+    "c": true
+   },
+   {
+    "t": "jedině na základě volání funkce UpdateWindow",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 170
+ },
+ {
+  "q": "Textový kursor může být v daném okamžiku aktivní",
+  "opts": [
+   {
+    "t": "typicky jen jeden",
+    "c": true
+   },
+   {
+    "t": "více, podle počtu běžících aplikací",
+    "c": false
+   },
+   {
+    "t": "více, podle počtu oken",
+    "c": false
+   },
+   {
+    "t": "více, podle počtu editovacích prvků v aktivním okně",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 171
+ },
+ {
+  "q": "Při zpracování událostí v Qt pro následující kód NEPLATÍ “QObject::connect(&a, SIGNAL(valueChanged(int)), this, SLOT(setValue(int)));”",
+  "opts": [
+   {
+    "t": "“&a” je proměnná typu float reprezentující objekt, ve kterém vznikla událost",
+    "c": true
+   },
+   {
+    "t": "“valueChanged(int)” je signal",
+    "c": false
+   },
+   {
+    "t": "“this” je ukazatel na objekt, který má reagovat na událost",
+    "c": false
+   },
+   {
+    "t": "“setValue(int)” je slot",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 172
+ },
+ {
+  "q": "Součástí Qt tollkitu je nástroj na tvorbu gui, který se jmenuje",
+  "opts": [
+   {
+    "t": "glade",
+    "c": false
+   },
+   {
+    "t": "Visual Studio",
+    "c": false
+   },
+   {
+    "t": "designer",
+    "c": true
+   },
+   {
+    "t": "C++ Builder",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 173
+ },
+ {
+  "q": "QML je",
+  "opts": [
+   {
+    "t": "jazyk pro tvorbu uživatelských rozhraní",
+    "c": true
+   },
+   {
+    "t": "způsob uložení dalších binárních dat (ikony) při překladu programu",
+    "c": false
+   },
+   {
+    "t": "implementace hlavní smyčky programu, která umožňuje beh Qt na Windows",
+    "c": false
+   },
+   {
+    "t": "překladač Qt, který umožňuje fungování slotů a signálů",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 174
+ },
+ {
+  "q": "Kdy je správné nastavovat vlastnosti (property) DataContext u cíle data bindingu ve WPF (Windows Presentation Foundation)",
+  "opts": [
+   {
+    "t": "vždy, když se v datovém zdroji změnila data",
+    "c": false
+   },
+   {
+    "t": "vždy, když chceme překreslit cíl data bindingu",
+    "c": false
+   },
+   {
+    "t": "jen jednou nebo pokud chceme čerpat data z jiného datového zdroje než z aktuálně nastaveného",
+    "c": true
+   },
+   {
+    "t": "nejlépe nikdy, ušetří se tím čas a peníze",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 175
+ },
+ {
+  "q": "JavaScript je",
+  "opts": [
+   {
+    "t": "založený na jazyku Java, který prohlížeč zpracuje pomocí Java Virtual Machine",
+    "c": false
+   },
+   {
+    "t": "interpretovaný jazyk pro definování grafického vzhledu interaktivních prvků v HTML",
+    "c": false
+   },
+   {
+    "t": "interpretovaný jazyk pro ovládání interaktivních prvků spouštěný klientem",
+    "c": true
+   },
+   {
+    "t": "interpretovaný jazyk pro ovládání interaktivních prvků spouštěný serverem",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 176
+ },
+ {
+  "q": "Která z následujících situací není vhodná pro použití technologie AJAX?",
+  "opts": [
+   {
+    "t": "Automatické periodické obnovování venkovní teploty zobrazené na webové stráce. Bude tak vždy zobrazena aktuální teplota",
+    "c": false
+   },
+   {
+    "t": "Zobrazení menu webového portálu, které je na každé stránce stejné. Abychom jej tedy nemuseli na každé měnit zvlášť, uložíme jej na server a po načtení stránky zobrazíme AJAXem",
+    "c": true
+   },
+   {
+    "t": "Našeptávač u vyhledávání, kdy jsou uživatelovi průběžně navrhovány možnosti, jak píše",
+    "c": false
+   },
+   {
+    "t": "Průběžné ukládání (na pozadí) rozepsané zprávy v online e-mailovém klientovy",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 177
+ },
+ {
+  "q": "Pokud objektu XmlHttpRequest nastavíme jeho atribut onreadystatechange = lion",
+  "opts": [
+   {
+    "t": "V atributu onreadystatechange bude uložen řeťezec lion",
+    "c": false
+   },
+   {
+    "t": "Prohlížeč přestane zobrazovat načtenou stránku, protože za lion chyní (), aby se jednalo o přiřazení funkce",
+    "c": false
+   },
+   {
+    "t": "Při každé změně stavu HttpRequestObject se zavolá funkce s názvem lion, pokud daná funkce existuje",
+    "c": true
+   },
+   {
+    "t": "Nic se nestane. U přiřazení funkce lion chybí (), ale JavaScript tuto chybu ignoruje",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 178
+ },
+ {
+  "q": "Tabulky kaskádových stylů (Cascading Style Sheets) slouží",
+  "opts": [
+   {
+    "t": "k tvorbě dynamických stránek v jazyce DHTML",
+    "c": false
+   },
+   {
+    "t": "k popisu funkcí jednotlivých elementů napsaných ve značkovacích jazycích HTML, XHTML nebo XML",
+    "c": false
+   },
+   {
+    "t": "k popisu způsobu zobrazení stránek napsaných ve značkovacích jazycích HTML, XHTML nebo XML",
+    "c": true
+   },
+   {
+    "t": "nástroj pro tvorbu tabulek v HTML",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 179
+ },
+ {
+  "q": "Při zpracování událostí v Gtk pro následující kód platí “g_signal_connect(button, “clicked”, G_CALLBACK (hello), NULL);”",
+  "opts": [
+   {
+    "t": "button je makro pro automatické vytvoření tlačítka",
+    "c": false
+   },
+   {
+    "t": "“clicked” je ukazatel na funkci, která řídí zpracování událost kliknutí na tlačítko",
+    "c": false
+   },
+   {
+    "t": "“hello” je ukazatel na funkci, ve které je kód, který se má vykonat, když nastane událost “clicked”",
+    "c": true
+   },
+   {
+    "t": "NULL je v tomto případě konvence pro poslední parametr volaní funkce s proměnlivým počtem parametrů - např. “int average( int first, ...) {}” Skupina D",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 180
+ },
+ {
+  "q": "Přímá manipulace s objekty u GUI nedefinuje …",
+  "opts": [
+   {
+    "t": "viditelnost akcí a průběhů",
+    "c": false
+   },
+   {
+    "t": "okamžitou odezvu a průběh akcí",
+    "c": false
+   },
+   {
+    "t": "vratnost jednotlivých akcí",
+    "c": false
+   },
+   {
+    "t": "rozložení prvků GUI",
+    "c": true
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 181
+ },
+ {
+  "q": "Jak korektně překreslíte obsah aktuálního okna ve WinAPI:",
+  "opts": [
+   {
+    "t": "Zasláním zprávy WM_PAINT",
+    "c": false
+   },
+   {
+    "t": "Zavoláním funkce onPaint(HWND hWnd)",
+    "c": false
+   },
+   {
+    "t": "Požádáním o překreslení zavoláním funkce InvalidateRect(hwndMain, NULL, TRUE)",
+    "c": true
+   },
+   {
+    "t": "Pohybem kurzoru myši nad oknem při zprávě WM_MOUSE_MOVE",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 182
+ },
+ {
+  "q": "Událostmi řízený přístup (program):",
+  "opts": [
+   {
+    "t": "je vhodný pro tvorbu uživatelských rozhraní",
+    "c": true
+   },
+   {
+    "t": "pro tvorbu uživatelských rozhraní vhodný není",
+    "c": false
+   },
+   {
+    "t": "pro tvorbu uživatelských rozhraní nelze použít",
+    "c": false
+   },
+   {
+    "t": "Windows, na rozdíl od UNIXu (Linuxu) nepodporují",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 183
+ },
+ {
+  "q": "Jak se projeví nastavení barvy štětce při kreslení čáry pomocí funkce LineTo() ve WinAPI:",
+  "opts": [
+   {
+    "t": "vykreslená čára bude mít barvu nastaveného štětce",
+    "c": false
+   },
+   {
+    "t": "pokud se opakovaným způsobem voláním funkce LineTo() nakreslí uzavřený objekt, bude vyplněn barvou štětce",
+    "c": false
+   },
+   {
+    "t": "nebude mít žádný efekt",
+    "c": true
+   },
+   {
+    "t": "používají (mimo jiné) jako prostředek předávání údajů od klávesnice a myši",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 184
+ },
+ {
+  "q": "Zprávy ve Windows:",
+  "opts": [
+   {
+    "t": "zasílají z programu do periferních zařízení",
+    "c": false
+   },
+   {
+    "t": "ruší automaticky pokud je programem “zaneprázdněn”",
+    "c": false
+   },
+   {
+    "t": "přednostně vyřizují programy před jinou činností",
+    "c": false
+   },
+   {
+    "t": "používají (mimo jiné) jako prostředek předávání údajů od klávesnice a myší",
+    "c": true
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 185
+ },
+ {
+  "q": "Překreslování oken ve Windows se děje:",
+  "opts": [
+   {
+    "t": "na základě přání pana Billa Gatese",
+    "c": false
+   },
+   {
+    "t": "vždy co nejrychleji jak je to možné (před ostatními thready)",
+    "c": false
+   },
+   {
+    "t": "obvykle na základě příjmu zprávy (WM_PAINT)",
+    "c": true
+   },
+   {
+    "t": "jedině na základě volání API funkce UpdateWindow",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 186
+ },
+ {
+  "q": "Pro předávání zpráv v Qt se obvykle používá",
+  "opts": [
+   {
+    "t": "emit, signal, slot, connect",
+    "c": true
+   },
+   {
+    "t": "throw, catch, signal, slot",
+    "c": false
+   },
+   {
+    "t": "fetch, signal, slot",
+    "c": false
+   },
+   {
+    "t": "send, accept, signal, slot",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 187
+ },
+ {
+  "q": "V pr Qt se zpravidlao vytvoření makefile a následný překlad projektu používá",
+  "opts": [
+   {
+    "t": "imake",
+    "c": false
+   },
+   {
+    "t": "qmake",
+    "c": true
+   },
+   {
+    "t": "xmkmf",
+    "c": false
+   },
+   {
+    "t": "qt designer",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 188
+ },
+ {
+  "q": "Na zvolený prvek uživatelského rozhraní (tzv. Widget) je použito rozložení (angl. Layout). Tímto nastavením se obvykle snažíme ovlivnit hlavně velikost a pozici prvků",
+  "opts": [
+   {
+    "t": "v jeho okolí (jeho sourozenců ve stromové hierarchii)",
+    "c": false
+   },
+   {
+    "t": "uvnitř daného prvku (dceřiných prvků ve stromové hierarchii)",
+    "c": true
+   },
+   {
+    "t": "vně v rámci daného okna (přímo nadřazených prvků ve stromové hierarchii)",
+    "c": false
+   },
+   {
+    "t": "vně včetně ostatních oken zobrazených na obrazovce",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 189
+ },
+ {
+  "q": "čím je vykreslován WPF (Windows Presentation Foundation) komponent (a kompozitních efektů ve Windows) akcelerováno?",
+  "opts": [
+   {
+    "t": "OpneGL",
+    "c": false
+   },
+   {
+    "t": "Direct3D",
+    "c": true
+   },
+   {
+    "t": "disel generatorem",
+    "c": false
+   },
+   {
+    "t": "XNA",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 190
+ },
+ {
+  "q": "K čemu slouží Data Template v WPF (Windows Presentation Foundation)?",
+  "opts": [
+   {
+    "t": "definice chování UI prvku",
+    "c": false
+   },
+   {
+    "t": "definice vzhledu celého UI prvku",
+    "c": false
+   },
+   {
+    "t": "definice chování obsahu UI prvku",
+    "c": false
+   },
+   {
+    "t": "definice vzhledu obsahu UI prvku",
+    "c": true
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 191
+ },
+ {
+  "q": "Kdy je správné nastavovat vlastnost (property) DataContext u cíle data bindingu ve WPF?",
+  "opts": [
+   {
+    "t": "vždy, když se v datovém zdroji změnila data",
+    "c": false
+   },
+   {
+    "t": "vždy, když chceme překreslit cíl data bindingu",
+    "c": false
+   },
+   {
+    "t": "jen jednou nebo pokud chceme čerpat data z jiného datového zdroje než z aktuálně nastaveného",
+    "c": true
+   },
+   {
+    "t": "nejlépe nikdy, ušetří se tím čas a peníze",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 192
+ },
+ {
+  "q": "V WPF znamená nastavení šířky sloupce na hodnotu “n*”, kde n je kladné reálné číslo:",
+  "opts": [
+   {
+    "t": "šířka sloupce se automaticky přizpůsobí obsahu",
+    "c": false
+   },
+   {
+    "t": "poměr šířek všech takto označených sloupců je stejný jako poměr hvězdiček",
+    "c": true
+   },
+   {
+    "t": "každá hvězdička je 1/96 palce, pokud se nevlezeme do gridu, je odstraněn",
+    "c": false
+   },
+   {
+    "t": "šířka sloupce je n-tý násobek předchozího sloupce",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 193
+ },
+ {
+  "q": "JSON je nebo jsou",
+  "opts": [
+   {
+    "t": "kontejnery uživatelského rozhraní (tlačítka, seznamy) v jazyce JavaScript",
+    "c": false
+   },
+   {
+    "t": "textový formát pro ukládání a přenos dat",
+    "c": true
+   },
+   {
+    "t": "přenositelný spustitelný kód nezávislý na platformě, který je určen pro spuštění ve virtuálním stroji",
+    "c": false
+   },
+   {
+    "t": "knihovna zajišťující kompatibilitu JavaScriptu v různých prohlížečích",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 194
+ },
+ {
+  "q": "Které tvrzení o formátu JSON je pravdivé?",
+  "opts": [
+   {
+    "t": "jedná se o podmnožinu JavaScriptu, proto jej lze použít pouze v tomto jazyce",
+    "c": false
+   },
+   {
+    "t": "Při jeho zpracování funkcí eval v JavaScriptu je automaticky provedeno ošetření proti spuštěné nebezpečného kódu, který by v datech mohl být obsažen",
+    "c": false
+   },
+   {
+    "t": "jeho syntaxe téměř odpovídá jazyku JavaScript, ale v některých detailech se liší, proto obecně k jeho zpracování paser JasvaScriptu použít nelze",
+    "c": false
+   },
+   {
+    "t": "Oproti formátu XML je úspornější, co se týče množství potřebných znaků pro popis stejné struktury dat",
+    "c": true
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 195
+ },
+ {
+  "q": "Proč je technologie DOM (Document Object Model) důležitá pro tvorbu uživatelského rozhraní webových aplikací?",
+  "opts": [
+   {
+    "t": "slouží pouze pro zobrazování dat přijatých asynchronně technologií AJAX",
+    "c": false
+   },
+   {
+    "t": "Umožňuje nám měnit strukturu stránky za běhu, čímž lze do stránky přidat dynamiku",
+    "c": true
+   },
+   {
+    "t": "protože její implementace je ve všech prohlížečích stoprocentně kompatibilní",
+    "c": false
+   },
+   {
+    "t": "Jiná technologie neumožňuje adresovat konkrétní prvky webové stránky",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 196
+ },
+ {
+  "q": "Součástí GTK toolkitu je nástroj na tvorbu gui, který se jmenuje",
+  "opts": [
+   {
+    "t": "glade // Glade is the graphical interface-builder for GTK+ //zdroj: http://www.simple-is-better.org/gtk/#glade",
+    "c": true
+   },
+   {
+    "t": "Visual Studio g) designer h) C++",
+    "c": false
+   }
+  ],
+  "src": [
+   "2013-16"
+  ],
+  "id": 197
+ },
+ {
+  "q": "Zprávy ve Windows jsou: prostředkem komunikace jen mezi okny navzájem prostředkem komunikace jen mezi programy navzájem prostředkem komunikace mezi systémem, programy a okny bezpečným prostředkem komunikace se schránkou (clipboardem)",
+  "answer": "prostředkem komunikace mezi systémem, programy a okny",
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 198
+ },
+ {
+  "q": "Jakými technikami zjišťujeme uživatelské názory? Vyberte správné odpovědi:",
+  "answer": "Pohovorem. (50%), Dotazníkem. (50%)",
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 199
+ },
+ {
+  "q": "Wireframes v návrhu (mobilních) uživatelských rozhraní jsou: Vyberte správné odpovědi:",
+  "answer": "Typicky rukou na papír kreslené prvotní návrhy rozložení obrazovek a dalších prvků UI.",
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 200
+ },
+ {
+  "q": "Ot Resources umožňuje:",
+  "answer": "při překladu vložit do výsledného programu (například exe souboru) datové soubory (obrázky, agml, lokalizace, atd.)",
+  "src": [
+   "merge (tejd)",
+   "20-21 dadnooo"
+  ],
+  "id": 201
+ },
+ {
+  "q": "Jakým způsobem NELZE spustit kód (Javacript) z HTML dokumentu",
+  "answer": "funkcí “setFunction”, jejímž parametrem je jméno funkce",
+  "src": [
+   "merge (tejd)",
+   "20-21 dadnooo"
+  ],
+  "id": 202
+ },
+ {
+  "q": "Technologie AJAX se využívá především na Vyberte správné odpovědi:",
+  "answer": "neblokující komunikaci klienta se serverem",
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 203
+ },
+ {
+  "q": "OML je:",
+  "answer": "deklarativní programovací jazyk pro rychlé prototypování uživatelských rozhraní.",
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 204
+ },
+ {
+  "q": "Vyberte principiálně platná tvrzení o Kvantitativním testování.",
+  "answer": "Vhodné pro ověřování hypotéz. (33%), Výsledky testů jsou spíše objektivní. (33%), Lze eliminovat rušivé proměnné. (33%)",
+  "src": [
+   "merge (tejd)",
+   "20-21 dadnooo"
+  ],
+  "id": 205
+ },
+ {
+  "q": "Ot rozšiřuje C++ pomocí meta object compileru o následující",
+  "answer": "slots, signals, O OBJECT, O PROPERTY",
+  "src": [
+   "merge (tejd)",
+   "20-21 dadnooo"
+  ],
+  "id": 206
+ },
+ {
+  "q": "Jaké jsou hlavní principy a přínosy testování pomocí Verbálního protokolu?",
+  "answer": "Uživatel popisuje svoje pozorování, myšlenkové pochody. (50%), Využití více informací - tón hlasu, pocity. (50%)",
+  "src": [
+   "merge (tejd)",
+   "20-21 dadnooo"
+  ],
+  "id": 207
+ },
+ {
+  "q": "V Qt se ypravidla pro vytvoření makefile a následný překlad projektu používá:",
+  "answer": "qmake",
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 208
+ },
+ {
+  "q": "Komunikace prvků v knihovně Ot je realizována pomocí:",
+  "answer": "signálů a slotů, kdy slot je metoda volaná jako reakce na zachycený signál.",
+  "src": [
+   "merge (tejd)",
+   "20-21 dadnooo"
+  ],
+  "id": 209
+ },
+ {
+  "q": "Při zpracování událostí v Qt pro následující kód NEPLATÍ “QObject::connect(Sa, SIGNAL(valueChangedlint)), this, SLOT(setValue(int)));”",
+  "answer": "“&a” musí být vizuální komponenta",
+  "src": [
+   "merge (tejd)",
+   "20-21 dadnooo"
+  ],
+  "id": 210
+ },
+ {
+  "q": "Vyberte tvrzení, která principiálně platí o práci účastníků u metody Focus groups.",
+  "answer": "U účastníků pozorujeme, jaké mají pocity a názory o produktu. (50%), Účastníci diskutují o svých názorech a pocitech. (50%)",
+  "src": [
+   "merge (tejd)",
+   "20-21 dadnooo"
+  ],
+  "id": 211
+ },
+ {
+  "q": "Qt Ouick (vyberte správné tvrzení)",
+  "answer": "obsahuje jazyk podobný CSS pro návrh uživatelského rozhraní",
+  "src": [
+   "merge (tejd)",
+   "20-21 dadnooo"
+  ],
+  "id": 212
+ },
+ {
+  "q": "Seznam UlTableView načítá buňky z objektu referencovaného jako:",
+  "answer": "dataSource",
+  "src": [
+   "merge (tejd)",
+   "20-21 dadnooo"
+  ],
+  "id": 213
+ },
+ {
+  "q": "Pokud objektu XmIHttpReguest nastavíme jeho atribut “onreadystatechange = lion”",
+  "answer": "Při každé změně stavu HttpReaguestObject se zavolá funkce s názvem lion, pokud daná funkce existuje.",
+  "src": [
+   "merge (tejd)",
+   "20-21 dadnooo"
+  ],
+  "id": 214
+ },
+ {
+  "q": "Vyberte tvrzení, která principiálně platí o práci účastníků u metody Focus groups. Po společném představení produktu (konceptu), . . .",
+  "answer": "účastníci společně diskutují produkt (koncept).",
+  "src": [
+   "merge (tejd)",
+   "20-21 dadnooo"
+  ],
+  "id": 215
+ },
+ {
+  "q": "Vyberte principiálně platná tvrzení o Kvalitativním testování.",
+  "answer": "Malé množství případů. (33%), Zkoumá subjekt do hloubky. (33%), Relativně pomalý sběr dat. (33%)",
+  "src": [
+   "merge (tejd)",
+   "20-21 dadnooo"
+  ],
+  "id": 216
+ },
+ {
+  "q": "Které tvrzení o anonymní funkci NENÍ správné?",
+  "answer": "Anonymní funkce se provede vždy maximálně jednou.",
+  "src": [
+   "merge (tejd)",
+   "20-21 dadnooo"
+  ],
+  "id": 217
+ },
+ {
+  "q": "Multimodal Virtual Command - abstraktní rozhraní pro zpracování příkazu v různých případech Mutual Vector Coordination - optimální spolupráce vektorů reprezentující pole Model View Controller - data jsou oddělené od jejich reprezentace",
+  "answer": "Model View Controller - data jsou oddělené od jejich reprezentace",
+  "src": [
+   "merge (tejd)"
+  ],
+  "id": 218
+ },
+ {
+  "q": "Která z následujících situací je vhodná pro použití technologie AJAX?",
+  "answer": "Načtení detailních dat vybrané položky ze seznamu a jejich zobrazení., Našeptávač u vyhledávání, kdy jsou uživateli průběžně navrhovány možnosti, jak píše., Průběžné ukládání rozepsané zprávy v online e-mailovém klientovi.",
+  "src": [
+   "2025/26 (20q)"
+  ],
+  "id": 219
+ },
+ {
+  "q": "Jakým způsobem lze spustit kód (Javacript) z HTML dokumentu?",
+  "answer": "Navázáním funkce na událost prohlížeče (např. \"onclick\"), nastavením atributu \"onsubmit\" značky \"form\", nastavením atributu \"href\" značky \"a\"",
+  "src": [
+   "2025/26 (20q)"
+  ],
+  "id": 220
+ }
+]
