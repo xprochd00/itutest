@@ -287,7 +287,7 @@ function viewLearn(prevId) {
 }
 
 // Rozpracovaný test sa ukladá, aby sa nestratil pri obnovení stránky.
-// mode: 'one' = po jednej otázke, 'sheet' = všetky na jednej stránke, vyhodnotenie na konci
+// Test: všetky otázky na jednej stránke, vyhodnotenie na konci
 const EXAM = 'itu-exam-v2';
 let exam = null;
 function saveExam() {
@@ -300,7 +300,7 @@ function loadExam() {
   const e = JSON.parse(localStorage.getItem(EXAM) || 'null');
   if (!e) return null;
   const list = e.ids.map(id => Q.find(q => q.id === id)).filter(Boolean);
-  if (list.length !== e.ids.length) return null;
+  if (list.length !== e.ids.length || e.mode !== 'sheet') return null;
   return Object.assign(e, { list });
 }
 // Nový test: náhodne vybrané a zamiešané otázky (aj poradie možností); size 0 = všetky
@@ -320,32 +320,24 @@ function viewExamStart() {
   const all = pool();
   app.innerHTML = `<div class="card"><h2 style="margin-top:0">Test</h2>
     <p class="muted">Test neovplyvňuje postup v učení. Rozpracovaný test sa uloží, môžeš sa k nemu vrátiť.</p>
-    <h3>Všetko na jednej stránke</h3>
-    <p class="muted" style="font-size:14px">Odpovedáš bez kontroly, vyhodnotí sa až na konci.</p>
+    <p class="muted" style="font-size:14px">Všetky otázky sú na jednej stránke, odpovedáš bez kontroly a vyhodnotí sa až na konci.</p>
     <div class="actions">
       <button class="primary" data-m="sheet" data-n="20">20 náhodných otázok</button>
       <button data-m="sheet" data-n="all">Všetky otázky (${all.length})</button>
-    </div>
-    <h3>Po jednej otázke</h3>
-    <p class="muted" style="font-size:14px">Po každej otázke hneď vidíš, či si odpovedal správne.</p>
-    <div class="actions">
-      <button data-m="one" data-n="20">20 náhodných otázok</button>
-      <button data-m="one" data-n="all">Všetky otázky (${all.length})</button>
     </div></div>`;
   app.querySelectorAll('[data-m]').forEach(b => b.onclick = () => newExam(b.dataset.m, b.dataset.n === 'all' ? 0 : 20));
 }
 
 // Lišta nad testom: čo práve beží + návrat na výber testu (20 / všetky, režim)
 function examBar() {
-  const mode = exam.mode === 'sheet' ? 'všetko na jednej stránke' : 'po jednej otázke';
   return `<div class="card" style="padding:10px 14px"><div class="actions" style="margin:0">
-    <span class="muted" style="font-size:14px">Test: ${exam.list.length} otázok · ${mode}</span><span style="flex:1"></span>
+    <span class="muted" style="font-size:14px">Test: ${exam.list.length} otázok</span><span style="flex:1"></span>
     <button id="choose">Vybrať iný test</button></div></div>`;
 }
 function bindChoose() {
   const b = app.querySelector('#choose');
   if (b) b.onclick = () => {
-    const busy = !exam.done && (exam.mode === 'sheet' ? Object.values(exam.sel).some(v => v.length) : exam.i > 0 && exam.i < exam.list.length);
+    const busy = !exam.done && Object.values(exam.sel).some(v => v.length);
     if (busy && !confirm('Rozpracovaný test sa zahodí. Pokračovať?')) return;
     exam = null; saveExam(); viewExamStart();
   };
@@ -354,39 +346,7 @@ const againLabel = () => exam.size > 0 ? `Nový test (${exam.size} otázok)` : e
 function viewExam() {
   if (!exam) exam = loadExam();
   if (!exam) return viewExamStart();
-  if (exam.mode === 'sheet') return viewSheet();
-  if (exam.i >= exam.list.length) return examResult();
-  const q = exam.list[exam.i];
-  const ok = exam.results.filter(Boolean).length;
-  const box = document.createElement('div');
-  app.innerHTML = examBar() + `<div class="meta"><span>Otázka ${exam.i + 1} / ${exam.list.length}</span><span>Zatiaľ správne ${ok} / ${exam.i}</span></div>
-    <div class="progress"><div style="width:${100 * exam.i / exam.list.length}%"></div></div>`;
-  app.appendChild(box);
-  renderQuestion(box, q, {
-    header: 'Test',
-    nextLabel: exam.i + 1 === exam.list.length ? 'Výsledok' : 'Ďalšia',
-    recordProgress: false,
-    onDone: correct => { exam.results.push(correct); exam.i++; saveExam(); viewExam(); }
-  });
-  app.insertAdjacentHTML('beforeend', `<div class="actions"><button id="stop">Ukončiť a vyhodnotiť</button></div>`);
-  bindChoose();
-  app.querySelector('#stop').onclick = () => {
-    if (!confirm('Ukončiť test a vyhodnotiť zodpovedané otázky?')) return;
-    exam.list = exam.list.slice(0, exam.results.length); exam.i = exam.list.length; saveExam(); viewExam();
-  };
-  window.scrollTo(0, 0);
-}
-function examResult() {
-  keyHandler = null;
-  const ok = exam.results.filter(Boolean).length, n = exam.list.length;
-  const wrong = exam.list.filter((q, i) => !exam.results[i]);
-  app.innerHTML = `<div class="card"><h2 style="margin-top:0">Výsledok testu: ${ok} / ${n} (${n ? Math.round(100 * ok / n) : 0} %)</h2>
-    <div class="actions"><button class="primary" id="again">${againLabel()}</button><button id="choose">Vybrať iný test</button>
-    ${wrong.length ? `<button id="retry">Zopakovať chybné (${wrong.length})</button>` : ''}</div></div>
-    <div class="card">${exam.list.map((q, i) => ({ q, r: exam.results[i] })).sort((a, b) => a.r - b.r).map(x => listItem(x.q, x.r)).join('') || '<p class="muted">Žiadne zodpovedané otázky.</p>'}</div>`;
-  app.querySelector('#again').onclick = () => exam.size >= 0 ? newExam(exam.mode, exam.size) : (exam = null, saveExam(), viewExamStart());
-  if (wrong.length) app.querySelector('#retry').onclick = () => startExam(wrong, 'one');
-  bindChoose();
+  viewSheet();
 }
 
 // ---------- test na jednej stránke ----------
