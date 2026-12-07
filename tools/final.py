@@ -27,6 +27,9 @@ out=list(mc.values())+[v for v in ao.values() if norm(v['q']) not in mcq]
 if not __import__('os').environ.get('ALL'):
     out=[v for v in out if len(v['src'])>=2 or any('2025' in s for s in v['src'])]
     out=[v for v in out if 'opts' in v]   # len otázky s možnosťami (ako na teste)
-for i,v in enumerate(out): v['id']=i+1
+import hashlib
+for v in out:   # stabilné ID podľa obsahu, aby sa pri pregenerovaní nestratil postup
+    v['id']=hashlib.sha1((norm(v['q'])+'|'+'|'.join(sorted(norm(o['t']) for o in v['opts']))).encode()).hexdigest()[:8]
+assert len(set(v['id'] for v in out))==len(out)
 print(len(out),'questions (',sum(1 for v in out if 'opts' in v),'MC ); dropped',dropped, file=sys.stderr)
 json.dump(out,open(sys.argv[2],'w'),ensure_ascii=False,indent=1)

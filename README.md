@@ -8,7 +8,7 @@ Lokálne: `python3 -m http.server` v koreni repozitára a otvoriť http://localh
 
 ## Funkcie
 - **Učenie** – nové otázky idú náhodne; pri chybe sa otázka vráti po 5 iných otázkach. Otázka je naučená po 2 správnych odpovediach po sebe (aj pri správnej odpovedi napoprvé príde ešte raz o 5 otázok). Naučené otázky sa potom pýtajú už len náhodne (~10 %), pri chybe sa vrátia medzi učené.
-- **Test** – 20 náhodných otázok alebo všetky otázky, s vyhodnotením a možnosťou zopakovať chybné. Rozpracovaný test sa ukladá; neovplyvňuje postup v učení.
+- **Test** – 20 náhodných otázok alebo všetky; buď všetko na jednej stránke s vyhodnotením na konci, alebo po jednej otázke s okamžitou kontrolou. Po teste sa dajú zopakovať chybné. Rozpracovaný test sa ukladá; neovplyvňuje postup v učení.
 - **Všetky otázky** – prehľad so správnymi odpoveďami a vyhľadávaním.
 - Postup sa ukladá v prehliadači (localStorage). Ovládanie klávesnicou: `1–9` výber, `Enter` kontrola / ďalšia.
 

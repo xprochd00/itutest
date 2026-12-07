@@ -2,7 +2,7 @@ import pymupdf, re, json, sys, unicodedata
 import os
 D=os.environ.get('SRC', 'otazky/6_final_exam/')
 def clean(s):
-    s=s.translate(str.maketrans('ľąĽĄ','žšŽŠ'))
+    s=s.translate(str.maketrans('ľąĽĄ','žšŽŠ')).replace('SwiftUl','SwiftUI')
     s=s.replace('\xa0',' ').replace('\xad','-').replace('ﬁ','fi').replace('ﬂ','fl').replace('​','')
     s=re.sub(r'(\w)- (\w)', lambda m: m.group(1)+m.group(2) if m.group(2).islower() else m.group(0), s)
     return re.sub(r'\s+',' ',s).strip()

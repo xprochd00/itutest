@@ -23,7 +23,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 1
+  "id": "7fee5ede"
  },
  {
   "q": "Síla WPF je v tom, že umožňuje logické dělení GUI na:",
@@ -49,7 +49,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 2
+  "id": "b1acac1e"
  },
  {
   "q": "XAML je:",
@@ -75,7 +75,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 3
+  "id": "cd1483c4"
  },
  {
   "q": "Animace v Material Design:",
@@ -101,7 +101,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 4
+  "id": "811a3052"
  },
  {
   "q": "Device context ve WinAPI obecně reprezentuje:",
@@ -127,7 +127,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 5
+  "id": "bfb34d28"
  },
  {
   "q": "Podstatou asynchronní komunikace u technologie AJAX je",
@@ -154,7 +154,7 @@
    "merge (tejd)",
    "2013-16"
   ],
-  "id": 6
+  "id": "087eb8c0"
  },
  {
   "q": "Qwidget je",
@@ -181,7 +181,7 @@
    "merge (tejd)",
    "2013-16"
   ],
-  "id": 7
+  "id": "d4f9213c"
  },
  {
   "q": "Modální dialogové okno:",
@@ -208,7 +208,7 @@
    "merge (tejd)",
    "2013-16"
   ],
-  "id": 8
+  "id": "44cd55ad"
  },
  {
   "q": "Překreslování oken ve Windows se děje:",
@@ -234,7 +234,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 9
+  "id": "03221524"
  },
  {
   "q": "Pokud objektu XmlHttpRequest nastavíme jeho atribut \"onreadystatechange = lion\"",
@@ -260,7 +260,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 10
+  "id": "a0146494"
  },
  {
   "q": "Jaké jsou vlastnosti GTK platformy (jaká tvrzení platí)?",
@@ -286,7 +286,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 11
+  "id": "69c5123c"
  },
  {
   "q": "Pilotní testování je/slouží k:",
@@ -312,7 +312,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 12
+  "id": "ad74d0ee"
  },
  {
   "q": "Diagram případů užití (use case diagram) při návrhu uživatelského rozhraní umožňuje identifikovat:",
@@ -338,7 +338,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 13
+  "id": "da49e0c7"
  },
  {
   "q": "Součástí Qt toolkitu je nástroj na tvorbu GUI, který se jmenuje:",
@@ -364,7 +364,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 14
+  "id": "2c07ea6d"
  },
  {
   "q": "Do pravidel dobrého návrhu uživatelského rozhraní patří:",
@@ -390,7 +390,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 15
+  "id": "a41eb27b"
  },
  {
   "q": "Při stisku klávesy se ve Windows zašle zpráva:",
@@ -416,7 +416,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 16
+  "id": "659e51fb"
  },
  {
   "q": "Které tvrzení o formátu JSON JE pravdivé?",
@@ -442,7 +442,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 17
+  "id": "b5b60925"
  },
  {
   "q": "Mezi výhody využití technologie AJAX na klientovi patří",
@@ -468,7 +468,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 18
+  "id": "cf017ab3"
  },
  {
   "q": "Jaké layouty se nacházejí ve WPF:",
@@ -494,7 +494,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 19
+  "id": "f066bb26"
  },
  {
   "q": "Při prototypování GUI je validace a verifikace vhodná pro zjištění:",
@@ -524,7 +524,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 20
+  "id": "2a555096"
  },
  {
   "q": "Qt Quick (vyberte správné tvrzení)",
@@ -550,7 +550,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 21
+  "id": "33f31a0b"
  },
  {
   "q": "V Qt se zpravidla pro vytvoření makefile a následný překlad projektu používá:",
@@ -576,7 +576,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 22
+  "id": "b3a79f71"
  },
  {
   "q": "Qt Quick je/jsou:",
@@ -602,7 +602,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 23
+  "id": "113eb840"
  },
  {
   "q": "Jaké vlastnosti má materiál v pojetí Material Design?",
@@ -629,7 +629,7 @@
    "merge (tejd)"
   ],
   "note": "Za nesprávné odpovědi: Je plochý, má konstantní tloušťku, ohýbat/přehýbat se může pouze pokud je nejvyšším materiálem na obrazovce, vertikální pozice je daná pořadím (order) materiálů. (- 33,3%)",
-  "id": 24
+  "id": "44efe417"
  },
  {
   "q": "Při stisku a následném uvolnění klávesy 'a' se ve Windows generuje:",
@@ -656,7 +656,7 @@
    "merge (tejd)",
    "2013-16"
   ],
-  "id": 25
+  "id": "e79dac2e"
  },
  {
   "q": "Wireframes v návrhu (mobilních) uživatelských rozhraní jsou:",
@@ -682,7 +682,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 26
+  "id": "fed5494d"
  },
  {
   "q": "Kdy je správné nastavovat vlastnost (property) DataContext u cíle data bindingu ve WPF (Windows Presentation Foundation)?",
@@ -708,7 +708,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 27
+  "id": "772562de"
  },
  {
   "q": "Device context je:",
@@ -734,7 +734,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 28
+  "id": "8e37d12a"
  },
  {
   "q": "Zprávy se ve Windows:",
@@ -760,7 +760,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 29
+  "id": "f909aba4"
  },
  {
   "q": "Funkce nastavená pro obsluhu události readystatechange objektu XmlHttpRequest je volána",
@@ -786,7 +786,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 30
+  "id": "a72a81a8"
  },
  {
   "q": "Na zvolený prvek uživatelského rozhraní (tzv. Widget) je použito rozložení (angl. Layout). Tímto nastavením se obvykle snažíme ovlivnit hlavně velikost a pozici prvků:",
@@ -812,7 +812,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 31
+  "id": "5bd64f67"
  },
  {
   "q": "Mezi výhody použití technologie AJAX NEpatří",
@@ -839,7 +839,7 @@
    "merge (tejd)",
    "2013-16"
   ],
-  "id": 32
+  "id": "438d9c67"
  },
  {
   "q": "Které kroky obsahuje proces návrhu GUI:",
@@ -865,7 +865,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 33
+  "id": "69a90ee0"
  },
  {
   "q": "Konvertery ve WPF se používají na:",
@@ -891,7 +891,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 34
+  "id": "0ff62f8b"
  },
  {
   "q": "Responzivní design u webových uživatelských rozhraní znamená",
@@ -917,7 +917,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 35
+  "id": "0b9ef989"
  },
  {
   "q": "Qt Resources umožňuje:",
@@ -944,7 +944,7 @@
    "merge (tejd)",
    "2025/26"
   ],
-  "id": 36
+  "id": "677c9e49"
  },
  {
   "q": "Jak se projeví nastavení barvy štětce při kreslení čáry pomocí funkce LineTo() ve WinAPI:",
@@ -971,7 +971,7 @@
    "merge (tejd)",
    "2013-16"
   ],
-  "id": 37
+  "id": "e0cc571a"
  },
  {
   "q": "Čím je vykreslování WPF (Windows Presentation Foundation) komponent (a kompozitních efektů ve Windows) akcelerováno?",
@@ -997,7 +997,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 38
+  "id": "a4e77bd5"
  },
  {
   "q": "WPF (Windows Presentation Foundation) je:",
@@ -1023,7 +1023,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 39
+  "id": "b686692c"
  },
  {
   "q": "Qt controls je:",
@@ -1049,7 +1049,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 40
+  "id": "8f611af2"
  },
  {
   "q": "Data ve formátu JSON pomocí JavaScriptu NELZE zpracovat",
@@ -1075,7 +1075,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 41
+  "id": "2c37bb72"
  },
  {
   "q": "Qt rozšiřuje C++ pomocí meta object compileru o následující",
@@ -1102,7 +1102,7 @@
    "merge (tejd)",
    "2013-16"
   ],
-  "id": 42
+  "id": "0420bd9c"
  },
  {
   "q": "Jaké jsou principy zajištění použitelnosti GUI?",
@@ -1128,7 +1128,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 43
+  "id": "67087605"
  },
  {
   "q": "Přímá manipulace s objekty u GUI definuje:",
@@ -1155,7 +1155,7 @@
    "merge (tejd)"
   ],
   "note": "Za nesprávné odpovědi: jednotlivé akce jsou nevratné (-50%)",
-  "id": 44
+  "id": "7a06ab0c"
  },
  {
   "q": "Která datová struktura nejlépe odpovídá popisu webové stránky pomocí DOM (Document Object Model)?",
@@ -1182,7 +1182,7 @@
    "merge (tejd)",
    "2013-16"
   ],
-  "id": 45
+  "id": "5d3326ee"
  },
  {
   "q": "Stav kláves na klávesnici a myši lze ve Windows zjistit:",
@@ -1209,7 +1209,7 @@
    "merge (tejd)"
   ],
   "note": "Za nesprávné odpovědi: pouze ze zpráv přicházejících od myši a klávesnice (-33%)",
-  "id": 46
+  "id": "f621f687"
  },
  {
   "q": "Interaktivní reakce webové stránky pomocí jazyka JavaScript programujeme",
@@ -1235,7 +1235,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 47
+  "id": "97a3391a"
  },
  {
   "q": "Technologie AJAX umožňuje",
@@ -1261,7 +1261,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 48
+  "id": "4bd03a53"
  },
  {
   "q": "Qobject je",
@@ -1288,7 +1288,7 @@
    "merge (tejd)",
    "2013-16"
   ],
-  "id": 49
+  "id": "645f4b64"
  },
  {
   "q": "Pro správnou funkci TwoWay data bindingu ve WPF je nutné implementovat rozhraní:",
@@ -1314,7 +1314,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 50
+  "id": "c8c11674"
  },
  {
   "q": "Který řádek obsahuje jen a pouze správné typy Data Bindingu WPF (Windows Presentation Foundation)?",
@@ -1340,7 +1340,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 51
+  "id": "073588f1"
  },
  {
   "q": "Jaké informace jsou nutné pro zajištění práv testerů?",
@@ -1366,7 +1366,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 52
+  "id": "e3ea1722"
  },
  {
   "q": "U režimu oken MDI (Multiple-Document Interface) platí, že",
@@ -1393,7 +1393,7 @@
    "merge (tejd)",
    "2013-16"
   ],
-  "id": 53
+  "id": "7d865347"
  },
  {
   "q": "Komponenty jsou:",
@@ -1419,7 +1419,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 54
+  "id": "7f4f60aa"
  },
  {
   "q": "Při zpracování událostí v Qt pro následující kód NEPLATÍ \"QObject::connect(&a, SIGNAL(valueChanged(int)), this, SLOT(setValue(int)));\"",
@@ -1445,7 +1445,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 55
+  "id": "beebafa6"
  },
  {
   "q": "Proč je technologie DOM (Document Object Model) důležitá pro tvorbu uživatelských rozhraní webových aplikací?",
@@ -1471,7 +1471,7 @@
    "19-20 xenix",
    "merge (tejd)"
   ],
-  "id": 56
+  "id": "99833e95"
  },
  {
   "q": "Co je charakteristické pro persony:",
@@ -1497,7 +1497,7 @@
    "2025/26 nové",
    "2025/26"
   ],
-  "id": 57
+  "id": "30dbb6e3"
  },
  {
   "q": "Jaké jsou fáze vývoje mobilní aplikace?",
@@ -1522,7 +1522,7 @@
   "src": [
    "2025/26 nové"
   ],
-  "id": 58
+  "id": "5c8cdd13"
  },
  {
   "q": "Na co by se mohlo hodit v programu Figma použít auto layout?",
@@ -1548,7 +1548,7 @@
    "2025/26 nové",
    "2025/26"
   ],
-  "id": 59
+  "id": "d6d99e1a"
  },
  {
   "q": "Nemodální dialogové okno:",
@@ -1573,7 +1573,7 @@
   "src": [
    "2025/26 nové"
   ],
-  "id": 60
+  "id": "199855ce"
  },
  {
   "q": "Co je/jsou vývojové prostředí od firmy Apple pro tvorbu aplikací pro iOS:",
@@ -1583,7 +1583,7 @@
     "c": true
    },
    {
-    "t": "SwiftUl",
+    "t": "SwiftUI",
     "c": false
    },
    {
@@ -1592,9 +1592,10 @@
    }
   ],
   "src": [
-   "2025/26 nové"
+   "2025/26 nové",
+   "2025/26"
   ],
-  "id": 61
+  "id": "f7c6a89a"
  },
  {
   "q": "Vyberte cílené úkoly, které by byly vhodné při testování klíčových úkolů aplikace:",
@@ -1619,7 +1620,7 @@
   "src": [
    "2025/26 nové"
   ],
-  "id": 62
+  "id": "b6082ba1"
  },
  {
   "q": "Událostmi řízený přístup (program):",
@@ -1645,7 +1646,7 @@
    "2025/26 nové",
    "2025/26"
   ],
-  "id": 63
+  "id": "2da07608"
  },
  {
   "q": "Proč je DOM (Document Object Model) důležitý pro tvorbu uživatelských rozhraní webových aplikací?",
@@ -1675,7 +1676,7 @@
    "2025/26 nové",
    "2025/26"
   ],
-  "id": 64
+  "id": "6fc5029a"
  },
  {
   "q": "Jakým způsobem Ize spustit kód (Javacript) z HTML dokumentu?",
@@ -1700,7 +1701,7 @@
   "src": [
    "2025/26 nové"
   ],
-  "id": 65
+  "id": "833e7c85"
  },
  {
   "q": "Douglas Engelbart byl/platí o něm:",
@@ -1726,7 +1727,7 @@
    "2025/26 nové",
    "2025/26"
   ],
-  "id": 66
+  "id": "59971b14"
  },
  {
   "q": "Ukazatel myši (tzv. pointer) má podobu/tvar:",
@@ -1752,7 +1753,7 @@
    "merge (tejd)",
    "2013-16"
   ],
-  "id": 67
+  "id": "43bb1771"
  },
  {
   "q": "U režimu oken SDI (Single-Document Interface) NEPLATÍ, že:",
@@ -1779,7 +1780,7 @@
    "2013-16"
   ],
   "note": "Tato otazka bola chybne zadana do testu, spravna odpoved je len a)",
-  "id": 68
+  "id": "9dd26a20"
  },
  {
   "q": "Jaká tvrzení principiálně platí o moderních webových aplikacích?",
@@ -1804,7 +1805,7 @@
   "src": [
    "2025/26"
   ],
-  "id": 69
+  "id": "e61d6957"
  },
  {
   "q": "Jmenujte architektury pro tvorbu uživatelského rozhraní aplikace v iOS:",
@@ -1825,7 +1826,7 @@
   "src": [
    "2025/26"
   ],
-  "id": 70
+  "id": "a0838e2e"
  },
  {
   "q": "Jak lze testovat iOS aplikaci? Vyberte správné odpovědi.",
@@ -1850,7 +1851,7 @@
   "src": [
    "2025/26"
   ],
-  "id": 71
+  "id": "67c39d0e"
  },
  {
   "q": "Které následující komponenty mají charakter View Controlleru:",
@@ -1875,7 +1876,7 @@
   "src": [
    "2025/26"
   ],
-  "id": 72
+  "id": "ca3f79c3"
  },
  {
   "q": "Post-WIMP označuje:",
@@ -1900,7 +1901,7 @@
   "src": [
    "2025/26"
   ],
-  "id": 73
+  "id": "9f85342a"
  },
  {
   "q": "Jaké jsou případy užití aplikace pro předpověď počasí?",
@@ -1929,7 +1930,7 @@
   "src": [
    "2025/26"
   ],
-  "id": 74
+  "id": "db6e05ef"
  },
  {
   "q": "DOM (Document Object Model) nám umožňuje",
@@ -1954,7 +1955,7 @@
   "src": [
    "2025/26"
   ],
-  "id": 75
+  "id": "8168a901"
  },
  {
   "q": "Co znamená, když je okno \"modální\":",
@@ -1979,7 +1980,7 @@
   "src": [
    "2025/26"
   ],
-  "id": 76
+  "id": "858d39ea"
  },
  {
   "q": "Ukazatel myši (tzv. pointer) má podobu/tvar:",
@@ -2004,28 +2005,7 @@
   "src": [
    "2025/26"
   ],
-  "id": 77
- },
- {
-  "q": "Co je/jsou vývojové prostředí od firmy Apple pro tvorbu aplikací pro iOS:",
-  "opts": [
-   {
-    "t": "VisualStudio",
-    "c": false
-   },
-   {
-    "t": "XCode",
-    "c": true
-   },
-   {
-    "t": "SwiftUI",
-    "c": false
-   }
-  ],
-  "src": [
-   "2025/26"
-  ],
-  "id": 78
+  "id": "9a696b2d"
  },
  {
   "q": "JSON je nebo jsou",
@@ -2050,6 +2030,6 @@
   "src": [
    "2025/26"
   ],
-  "id": 79
+  "id": "cd9848bb"
  }
 ]

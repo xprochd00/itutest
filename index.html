@@ -77,11 +77,27 @@
 <main id="app"><p class="muted">Načítavam otázky…</p></main>
 
 <script>
-const STORE = 'itu-progress-v3';
+const STORE = 'itu-progress-v4';
 const SETTINGS = 'itu-settings-v2';
 let Q = [];
 // progress: { n: počet zodpovedaných otázok pri učení, q: { id -> {ok, bad, streak, state, due} } }
-let progress = JSON.parse(localStorage.getItem(STORE) || '{"n":0,"q":{}}');
+let progress = JSON.parse(localStorage.getItem(STORE) || 'null') || migrateV3();
+// Prenos postupu zo starej verzie (číselné ID otázok) na stabilné ID.
+function migrateV3() {
+  const old = JSON.parse(localStorage.getItem('itu-progress-v3') || 'null');
+  const p = { n: old ? old.n : 0, q: {} };
+  if (old) {
+    const MAP = {"1":"7fee5ede","2":"b1acac1e","3":"cd1483c4","4":"811a3052","5":"bfb34d28","6":"087eb8c0","7":"d4f9213c","8":"44cd55ad","9":"03221524","10":"a0146494","11":"69c5123c","12":"ad74d0ee","13":"da49e0c7","14":"2c07ea6d","15":"a41eb27b","16":"659e51fb","17":"b5b60925","18":"cf017ab3","19":"f066bb26","20":"2a555096","21":"33f31a0b","22":"b3a79f71","23":"113eb840","24":"44efe417","25":"e79dac2e","26":"fed5494d","27":"772562de","28":"8e37d12a","29":"f909aba4","30":"a72a81a8","31":"5bd64f67","32":"438d9c67","33":"69a90ee0","34":"0ff62f8b","35":"0b9ef989","36":"677c9e49","37":"e0cc571a","38":"a4e77bd5","39":"b686692c","40":"8f611af2","41":"2c37bb72","42":"0420bd9c","43":"67087605","44":"7a06ab0c","45":"5d3326ee","46":"f621f687","47":"97a3391a","48":"4bd03a53","49":"645f4b64","50":"c8c11674","51":"073588f1","52":"e3ea1722","53":"7d865347","54":"7f4f60aa","55":"beebafa6","56":"99833e95","57":"30dbb6e3","58":"5c8cdd13","59":"d6d99e1a","60":"199855ce","61":"f7c6a89a","62":"b6082ba1","63":"2da07608","64":"6fc5029a","65":"833e7c85","66":"59971b14","67":"43bb1771","68":"9dd26a20","69":"e61d6957","70":"a0838e2e","71":"67c39d0e","72":"ca3f79c3","73":"9f85342a","74":"db6e05ef","75":"8168a901","76":"858d39ea","77":"9a696b2d","78":"f7c6a89a","79":"cd9848bb"};
+    for (const [id, s] of Object.entries(old.q)) {
+      const nid = MAP[id];
+      if (nid && (!p.q[nid] || s.ok > p.q[nid].ok)) p.q[nid] = s;
+    }
+    localStorage.removeItem('itu-progress-v3');
+  }
+  localStorage.removeItem('itu-exam-v1');
+  localStorage.setItem(STORE, JSON.stringify(p));
+  return p;
+}
 let settings = Object.assign({ shuffleOpts: true }, JSON.parse(localStorage.getItem(SETTINGS) || '{}'));
 const app = document.getElementById('app');
 const GAP = 5;          // po chybe sa otázka vráti po 5 iných otázkach
@@ -271,17 +287,26 @@ function viewLearn(prevId) {
 }
 
 // Rozpracovaný test sa ukladá, aby sa nestratil pri obnovení stránky.
-const EXAM = 'itu-exam-v1';
+// mode: 'one' = po jednej otázke, 'sheet' = všetky na jednej stránke, vyhodnotenie na konci
+const EXAM = 'itu-exam-v2';
 let exam = null;
-function saveExam() { localStorage.setItem(EXAM, JSON.stringify(exam && { ids: exam.list.map(q => q.id), i: exam.i, results: exam.results })); }
+function saveExam() {
+  localStorage.setItem(EXAM, JSON.stringify(exam && {
+    mode: exam.mode, ids: exam.list.map(q => q.id), i: exam.i, results: exam.results,
+    sel: exam.sel, order: exam.order, done: exam.done
+  }));
+}
 function loadExam() {
   const e = JSON.parse(localStorage.getItem(EXAM) || 'null');
   if (!e) return null;
   const list = e.ids.map(id => Q.find(q => q.id === id)).filter(Boolean);
-  return list.length === e.ids.length ? { list, i: e.i, results: e.results } : null;
+  if (list.length !== e.ids.length) return null;
+  return Object.assign(e, { list });
 }
-function startExam(list) {
-  exam = { list: shuffle(list), i: 0, results: [] };
+function startExam(list, mode) {
+  list = shuffle(list);
+  exam = { mode, list, i: 0, results: [], sel: {}, done: false, order: {} };
+  list.forEach(q => exam.order[q.id] = settings.shuffleOpts ? shuffle(q.opts.map((_, i) => i)) : q.opts.map((_, i) => i));
   saveExam(); viewExam();
 }
 function viewExamStart() {
@@ -289,16 +314,26 @@ function viewExamStart() {
   const all = pool();
   app.innerHTML = `<div class="card"><h2 style="margin-top:0">Test</h2>
     <p class="muted">Test neovplyvňuje postup v učení. Rozpracovaný test sa uloží, môžeš sa k nemu vrátiť.</p>
+    <h3>Všetko na jednej stránke</h3>
+    <p class="muted" style="font-size:14px">Odpovedáš bez kontroly, vyhodnotí sa až na konci.</p>
     <div class="actions">
-      <button class="primary" id="t20">20 náhodných otázok</button>
-      <button id="tall">Všetky otázky (${all.length})</button>
+      <button class="primary" data-n="20" data-m="sheet">20 náhodných otázok</button>
+      <button data-n="all" data-m="sheet">Všetky otázky (${all.length})</button>
+    </div>
+    <h3>Po jednej otázke</h3>
+    <p class="muted" style="font-size:14px">Po každej otázke hneď vidíš, či si odpovedal správne.</p>
+    <div class="actions">
+      <button data-n="20" data-m="one">20 náhodných otázok</button>
+      <button data-n="all" data-m="one">Všetky otázky (${all.length})</button>
     </div></div>`;
-  app.querySelector('#t20').onclick = () => startExam(shuffle(all).slice(0, 20));
-  app.querySelector('#tall').onclick = () => startExam(all);
+  app.querySelectorAll('[data-m]').forEach(b => b.onclick = () =>
+    startExam(b.dataset.n === 'all' ? all : shuffle(all).slice(0, 20), b.dataset.m));
 }
+
 function viewExam() {
   if (!exam) exam = loadExam();
   if (!exam) return viewExamStart();
+  if (exam.mode === 'sheet') return viewSheet();
   if (exam.i >= exam.list.length) return examResult();
   const q = exam.list[exam.i];
   const ok = exam.results.filter(Boolean).length;
@@ -328,7 +363,77 @@ function examResult() {
     ${wrong.length ? `<button id="retry">Zopakovať chybné (${wrong.length})</button>` : ''}</div></div>
     <div class="card">${exam.list.map((q, i) => ({ q, r: exam.results[i] })).sort((a, b) => a.r - b.r).map(x => listItem(x.q, x.r)).join('') || '<p class="muted">Žiadne zodpovedané otázky.</p>'}</div>`;
   app.querySelector('#again').onclick = () => { exam = null; saveExam(); viewExamStart(); };
-  if (wrong.length) app.querySelector('#retry').onclick = () => startExam(wrong);
+  if (wrong.length) app.querySelector('#retry').onclick = () => startExam(wrong, 'one');
+}
+
+// ---------- test na jednej stránke ----------
+const sheetCorrect = q => {
+  const sel = new Set(exam.sel[q.id] || []);
+  return q.opts.every((o, i) => o.c === sel.has(i));
+};
+function viewSheet() {
+  keyHandler = null;
+  const n = exam.list.length;
+  const answered = () => exam.list.filter(q => (exam.sel[q.id] || []).length).length;
+  let head;
+  if (exam.done) {
+    const ok = exam.list.filter(sheetCorrect).length;
+    const wrong = exam.list.filter(q => !sheetCorrect(q));
+    head = `<div class="card"><h2 style="margin-top:0">Výsledok testu: ${ok} / ${n} (${Math.round(100 * ok / n)} %)</h2>
+      <label class="chk"><input type="checkbox" id="onlyWrong"> Zobraziť len chybné</label>
+      <div class="actions"><button class="primary" id="again">Nový test</button>
+      ${wrong.length ? `<button id="retry">Zopakovať chybné (${wrong.length})</button>` : ''}</div></div>`;
+  } else {
+    head = `<div class="meta" style="position:sticky;top:var(--hdr,56px);background:var(--bg);padding:8px 0;z-index:2">
+      <span id="cnt"></span><span>vyhodnotí sa na konci</span></div>`;
+  }
+  const cards = exam.list.map((q, k) => {
+    const sel = new Set(exam.sel[q.id] || []);
+    const ok = exam.done && sheetCorrect(q);
+    return `<div class="card sheet-q" data-id="${q.id}" data-ok="${exam.done ? ok : ''}">
+      <div class="meta"><span>${k + 1} / ${n}</span>${exam.done ? (ok ? '<span class="badge ok">správne</span>' : '<span class="badge bad">chyba</span>') : ''}</div>
+      <p class="q">${esc(q.q)}</p>
+      ${exam.order[q.id].map(i => {
+        const c = q.opts[i].c, s = sel.has(i);
+        const cls = !exam.done ? (s ? 'sel' : '') : (c ? (s ? 'ok' : 'ok missed') : (s ? 'bad' : ''));
+        return `<button class="opt ${cls}" data-i="${i}"><span class="key">${s ? '✓' : ''}</span><span>${esc(q.opts[i].t)}</span></button>`;
+      }).join('')}
+      ${exam.done && q.note ? `<div class="note">Poznámka zo zdroja: ${esc(q.note)}</div>` : ''}
+    </div>`;
+  }).join('');
+  const foot = exam.done ? '' : `<div class="actions"><button class="primary" id="eval">Vyhodnotiť test</button><button id="cancel">Zrušiť test</button></div>`;
+  app.innerHTML = head + cards + foot;
+  document.documentElement.style.setProperty('--hdr', document.querySelector('header').offsetHeight + 'px');
+
+  if (exam.done) {
+    app.querySelector('#again').onclick = () => { exam = null; saveExam(); viewExamStart(); };
+    const r = app.querySelector('#retry');
+    if (r) r.onclick = () => startExam(exam.list.filter(q => !sheetCorrect(q)), 'sheet');
+    app.querySelector('#onlyWrong').onchange = e =>
+      app.querySelectorAll('.sheet-q').forEach(c => c.style.display = e.target.checked && c.dataset.ok === 'true' ? 'none' : '');
+    return;
+  }
+  const upd = () => app.querySelector('#cnt').textContent = `Zodpovedané ${answered()} / ${n}`;
+  upd();
+  app.querySelectorAll('.sheet-q').forEach(card => {
+    const id = card.dataset.id;
+    card.querySelectorAll('.opt').forEach(b => b.onclick = () => {
+      const i = +b.dataset.i, s = new Set(exam.sel[id] || []);
+      s.has(i) ? s.delete(i) : s.add(i);
+      exam.sel[id] = [...s];
+      b.classList.toggle('sel', s.has(i));
+      b.querySelector('.key').textContent = s.has(i) ? '✓' : '';
+      saveExam(); upd();
+    });
+  });
+  app.querySelector('#eval').onclick = () => {
+    const left = n - answered();
+    if (left && !confirm(`Nezodpovedal si ${left} otázok (budú počítané ako chybné). Vyhodnotiť?`)) return;
+    exam.done = true; saveExam(); viewSheet(); window.scrollTo(0, 0);
+  };
+  app.querySelector('#cancel').onclick = () => {
+    if (confirm('Zrušiť test? Odpovede sa stratia.')) { exam = null; saveExam(); viewExamStart(); }
+  };
 }
 
 function listItem(q, result) {
